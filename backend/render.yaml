@@ -1,0 +1,19 @@
+# Render Blueprint. Optional — you can also set these same values in the Render web UI.
+# To use: in the Render dashboard pick "New → Blueprint" and point it at this repo.
+services:
+  - type: web
+    name: youtube-virality-api
+    runtime: python
+    region: oregon
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false            # ← set this in the Render dashboard, never in the repo
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: PYTHON_VERSION
+        value: "3.11.9"

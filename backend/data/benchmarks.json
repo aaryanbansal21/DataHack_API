@@ -1,0 +1,7582 @@
+{
+  "generated_at": "2026-04-19T13:43:40.898774+00:00",
+  "source_rows": 178399,
+  "countries": [
+    "BR",
+    "CA",
+    "DE",
+    "FR",
+    "GB",
+    "IN",
+    "JP",
+    "KR",
+    "MX",
+    "RU",
+    "US"
+  ],
+  "category_names": {
+    "1": "Film & Animation",
+    "2": "Autos & Vehicles",
+    "10": "Music",
+    "15": "Pets & Animals",
+    "17": "Sports",
+    "18": "Short Movies",
+    "19": "Travel & Events",
+    "20": "Gaming",
+    "21": "Videoblogging",
+    "22": "People & Blogs",
+    "23": "Comedy",
+    "24": "Entertainment",
+    "25": "News & Politics",
+    "26": "Howto & Style",
+    "27": "Education",
+    "28": "Science & Technology",
+    "29": "Nonprofits & Activism",
+    "30": "Movies",
+    "31": "Anime/Animation",
+    "32": "Action/Adventure",
+    "33": "Classics",
+    "34": "Comedy (shows)",
+    "35": "Documentary",
+    "36": "Drama",
+    "37": "Family",
+    "38": "Foreign",
+    "39": "Horror",
+    "40": "Sci-Fi/Fantasy",
+    "41": "Thriller",
+    "42": "Shorts",
+    "43": "Shows",
+    "44": "Trailers"
+  },
+  "global": {
+    "video_count": 178399,
+    "views": {
+      "p25": 46013.0,
+      "p50": 231191.0,
+      "p75": 832252.5,
+      "p90": 2575814.200000003
+    },
+    "likes": {
+      "p25": 837.0,
+      "p50": 5198.0,
+      "p75": 22763.5,
+      "p90": 90158.0
+    },
+    "comments": {
+      "p25": 28.0,
+      "p50": 187.0,
+      "p75": 752.0,
+      "p90": 2476.2000000000116
+    },
+    "dislikes": {
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p90": 0.0
+    },
+    "like_rate": {
+      "p25": 0.011833755959459919,
+      "p50": 0.023358955058915044,
+      "p75": 0.044161108192897716,
+      "p90": 0.07603556780112089
+    },
+    "comment_rate": {
+      "p25": 0.00031041609924635505,
+      "p50": 0.0008507892504212124,
+      "p75": 0.0019151255860548528,
+      "p90": 0.00393699177174625
+    },
+    "dislike_rate": {
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p90": 0.0
+    },
+    "title_char_len": {
+      "p25": 35.0,
+      "p50": 50.0,
+      "p75": 69.0,
+      "p90": 90.0
+    },
+    "title_word_count": {
+      "p25": 6.0,
+      "p50": 8.0,
+      "p75": 11.0,
+      "p90": 15.0
+    },
+    "title_pattern_freq": {
+      "has_question": 0.05968082780733076,
+      "has_exclamation": 0.16539890918671069,
+      "has_digit": 0.3362126469318774,
+      "has_emoji": 0.18546068083341274,
+      "has_pipe_or_bracket": 0.3708036480025112,
+      "avg_allcaps_words": 1.5838149316980477
+    },
+    "publish_to_trend_hours": {
+      "p25": 1301.9752777777778,
+      "p50": 4571.5375,
+      "p75": 10903.676180555556,
+      "p90": 24904.992777777778
+    },
+    "publish_hour_utc_distribution": {
+      "0": 4242,
+      "1": 3428,
+      "2": 2657,
+      "3": 3745,
+      "4": 3355,
+      "5": 3558,
+      "6": 2893,
+      "7": 4733,
+      "8": 7438,
+      "9": 10097,
+      "10": 9095,
+      "11": 10832,
+      "12": 11168,
+      "13": 11039,
+      "14": 11499,
+      "15": 13348,
+      "16": 12367,
+      "17": 10009,
+      "18": 8278,
+      "19": 7161,
+      "20": 8302,
+      "21": 7420,
+      "22": 6369,
+      "23": 5366
+    },
+    "top_tags": [
+      {
+        "tag": "minecraft",
+        "count": 10353
+      },
+      {
+        "tag": "roblox",
+        "count": 7026
+      },
+      {
+        "tag": "k-pop",
+        "count": 5739
+      },
+      {
+        "tag": "trailer",
+        "count": 4822
+      },
+      {
+        "tag": "gameplay",
+        "count": 4741
+      },
+      {
+        "tag": "gaming",
+        "count": 4671
+      },
+      {
+        "tag": "bts",
+        "count": 4277
+      },
+      {
+        "tag": "shorts",
+        "count": 4213
+      },
+      {
+        "tag": "jin",
+        "count": 4202
+      },
+      {
+        "tag": "mobile game",
+        "count": 4194
+      },
+      {
+        "tag": "\ubc29\ud0c4\uc18c\ub144\ub2e8",
+        "count": 4194
+      },
+      {
+        "tag": "\uc288\uac00",
+        "count": 4194
+      },
+      {
+        "tag": "\ubc29\ud0c4",
+        "count": 4193
+      },
+      {
+        "tag": "rm",
+        "count": 4192
+      },
+      {
+        "tag": "jung kook",
+        "count": 4192
+      },
+      {
+        "tag": "bangtan",
+        "count": 4191
+      },
+      {
+        "tag": "\uc54c\uc5e0",
+        "count": 4191
+      },
+      {
+        "tag": "suga",
+        "count": 4191
+      },
+      {
+        "tag": "\uc81c\uc774\ud649",
+        "count": 4191
+      },
+      {
+        "tag": "jhope",
+        "count": 4191
+      },
+      {
+        "tag": "\uc9c0\ubbfc",
+        "count": 4191
+      },
+      {
+        "tag": "\uc815\uad6d",
+        "count": 4191
+      },
+      {
+        "tag": "j-hope",
+        "count": 4191
+      },
+      {
+        "tag": "jimin",
+        "count": 4191
+      },
+      {
+        "tag": "bts v",
+        "count": 4191
+      },
+      {
+        "tag": "game",
+        "count": 4115
+      },
+      {
+        "tag": "funny",
+        "count": 3994
+      },
+      {
+        "tag": "brawl stars",
+        "count": 3701
+      },
+      {
+        "tag": "live",
+        "count": 3504
+      },
+      {
+        "tag": "music",
+        "count": 3347
+      },
+      {
+        "tag": "cinema",
+        "count": 3270
+      },
+      {
+        "tag": "film",
+        "count": 3154
+      },
+      {
+        "tag": "2025",
+        "count": 3013
+      },
+      {
+        "tag": "auraserenity",
+        "count": 2893
+      },
+      {
+        "tag": "fortnite",
+        "count": 2774
+      },
+      {
+        "tag": "emotional",
+        "count": 2768
+      },
+      {
+        "tag": "movie",
+        "count": 2711
+      },
+      {
+        "tag": "\u043c\u0430\u0439\u043d\u043a\u0440\u0430\u0444\u0442",
+        "count": 2683
+      },
+      {
+        "tag": "deutsch",
+        "count": 2671
+      },
+      {
+        "tag": "lyrics",
+        "count": 2617
+      },
+      {
+        "tag": "indiepop",
+        "count": 2605
+      },
+      {
+        "tag": "\u5b9f\u6cc1",
+        "count": 2568
+      },
+      {
+        "tag": "kpop",
+        "count": 2507
+      },
+      {
+        "tag": "anime",
+        "count": 2471
+      },
+      {
+        "tag": "games",
+        "count": 2432
+      },
+      {
+        "tag": "\u30b2\u30fc\u30e0",
+        "count": 2428
+      },
+      {
+        "tag": "laufey",
+        "count": 2427
+      },
+      {
+        "tag": "supercell game",
+        "count": 2350
+      },
+      {
+        "tag": "battle royale",
+        "count": 2345
+      },
+      {
+        "tag": "mobile strategy game",
+        "count": 2296
+      }
+    ],
+    "top_title_tokens": [
+      {
+        "token": "shorts",
+        "count": 7495
+      },
+      {
+        "token": "trailer",
+        "count": 7111
+      },
+      {
+        "token": "2025",
+        "count": 6299
+      },
+      {
+        "token": "lyrics",
+        "count": 6295
+      },
+      {
+        "token": "minecraft",
+        "count": 6145
+      },
+      {
+        "token": "song",
+        "count": 4648
+      },
+      {
+        "token": "2026",
+        "count": 4401
+      },
+      {
+        "token": "roblox",
+        "count": 3750
+      },
+      {
+        "token": "brawl",
+        "count": 3622
+      },
+      {
+        "token": "brainrot",
+        "count": 3262
+      },
+      {
+        "token": "stars",
+        "count": 3086
+      },
+      {
+        "token": "letra",
+        "count": 2813
+      },
+      {
+        "token": "now",
+        "count": 2523
+      },
+      {
+        "token": "netflix",
+        "count": 2472
+      },
+      {
+        "token": "teaser",
+        "count": 2447
+      },
+      {
+        "token": "season",
+        "count": 2321
+      },
+      {
+        "token": "love",
+        "count": 2250
+      },
+      {
+        "token": "game",
+        "count": 2196
+      },
+      {
+        "token": "day",
+        "count": 2164
+      },
+      {
+        "token": "que",
+        "count": 2156
+      },
+      {
+        "token": "metallica",
+        "count": 2056
+      },
+      {
+        "token": "audio",
+        "count": 2039
+      },
+      {
+        "token": "gorillaz",
+        "count": 2005
+      },
+      {
+        "token": "music",
+        "count": 1964
+      },
+      {
+        "token": "steal",
+        "count": 1836
+      },
+      {
+        "token": "annonce",
+        "count": 1821
+      },
+      {
+        "token": "bande",
+        "count": 1785
+      },
+      {
+        "token": "sur",
+        "count": 1718
+      },
+      {
+        "token": "hope",
+        "count": 1681
+      },
+      {
+        "token": "enhypen",
+        "count": 1604
+      },
+      {
+        "token": "bts",
+        "count": 1598
+      },
+      {
+        "token": "movie",
+        "count": 1566
+      },
+      {
+        "token": "jin",
+        "count": 1563
+      },
+      {
+        "token": "part",
+        "count": 1551
+      },
+      {
+        "token": "ich",
+        "count": 1534
+      },
+      {
+        "token": "man",
+        "count": 1522
+      },
+      {
+        "token": "one",
+        "count": 1505
+      },
+      {
+        "token": "episode",
+        "count": 1457
+      },
+      {
+        "token": "gameplay",
+        "count": 1456
+      },
+      {
+        "token": "dance",
+        "count": 1443
+      },
+      {
+        "token": "get",
+        "count": 1434
+      },
+      {
+        "token": "feat",
+        "count": 1413
+      },
+      {
+        "token": "100",
+        "count": 1395
+      },
+      {
+        "token": "first",
+        "count": 1393
+      },
+      {
+        "token": "die",
+        "count": 1344
+      },
+      {
+        "token": "all",
+        "count": 1323
+      },
+      {
+        "token": "only",
+        "count": 1317
+      },
+      {
+        "token": "mubi",
+        "count": 1311
+      },
+      {
+        "token": "les",
+        "count": 1261
+      },
+      {
+        "token": "jhope",
+        "count": 1246
+      }
+    ]
+  },
+  "by_category": {
+    "1": {
+      "video_count": 9342,
+      "views": {
+        "p25": 15453.25,
+        "p50": 47653.5,
+        "p75": 224049.0,
+        "p90": 962652.3999999979
+      },
+      "likes": {
+        "p25": 317.25,
+        "p50": 1081.0,
+        "p75": 4021.0,
+        "p90": 22166.5
+      },
+      "comments": {
+        "p25": 15.0,
+        "p50": 67.0,
+        "p75": 253.0,
+        "p90": 728.0
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.012469915718255554,
+        "p50": 0.022899682735304648,
+        "p75": 0.03891178895300907,
+        "p90": 0.061601069326185594
+      },
+      "comment_rate": {
+        "p25": 0.00048828125,
+        "p50": 0.0011351728955640936,
+        "p75": 0.002118380062305296,
+        "p90": 0.0037042383937782256
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 42.0,
+        "p50": 55.0,
+        "p75": 71.0,
+        "p90": 89.0
+      },
+      "title_word_count": {
+        "p25": 7.0,
+        "p50": 9.0,
+        "p75": 12.0,
+        "p90": 15.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.060051380860629416,
+        "has_exclamation": 0.06936416184971098,
+        "has_digit": 0.5753585955898095,
+        "has_emoji": 0.15478484264611433,
+        "has_pipe_or_bracket": 0.6663455362877329,
+        "avg_allcaps_words": 1.0722543352601157
+      },
+      "publish_to_trend_hours": {
+        "p25": 985.9891666666666,
+        "p50": 3466.4906944444447,
+        "p75": 6561.780277777778,
+        "p90": 12217.975
+      },
+      "publish_hour_utc_distribution": {
+        "0": 209,
+        "1": 98,
+        "2": 135,
+        "3": 85,
+        "4": 77,
+        "5": 136,
+        "6": 127,
+        "7": 209,
+        "8": 202,
+        "9": 217,
+        "10": 294,
+        "11": 360,
+        "12": 456,
+        "13": 657,
+        "14": 815,
+        "15": 758,
+        "16": 1274,
+        "17": 772,
+        "18": 688,
+        "19": 403,
+        "20": 435,
+        "21": 323,
+        "22": 348,
+        "23": 264
+      },
+      "top_tags": [
+        {
+          "tag": "cinema",
+          "count": 2211
+        },
+        {
+          "tag": "bande annonce",
+          "count": 2091
+        },
+        {
+          "tag": "film",
+          "count": 1878
+        },
+        {
+          "tag": "2025",
+          "count": 1672
+        },
+        {
+          "tag": "trailer",
+          "count": 1589
+        },
+        {
+          "tag": "vf",
+          "count": 1420
+        },
+        {
+          "tag": "anime",
+          "count": 1128
+        },
+        {
+          "tag": "crunchyroll",
+          "count": 1105
+        },
+        {
+          "tag": "fran\u00e7ais",
+          "count": 1038
+        },
+        {
+          "tag": "2026",
+          "count": 1021
+        },
+        {
+          "tag": "filmsactu",
+          "count": 1001
+        },
+        {
+          "tag": "filmes",
+          "count": 816
+        },
+        {
+          "tag": "anime trailer",
+          "count": 524
+        },
+        {
+          "tag": "curiosidades",
+          "count": 522
+        },
+        {
+          "tag": "tr\u00e1iler",
+          "count": 501
+        },
+        {
+          "tag": "pel\u00edcula",
+          "count": 500
+        },
+        {
+          "tag": "espa\u00f1ol",
+          "count": 500
+        },
+        {
+          "tag": "kinoman",
+          "count": 499
+        },
+        {
+          "tag": "trailers",
+          "count": 494
+        },
+        {
+          "tag": "lan\u00e7amentos;",
+          "count": 492
+        },
+        {
+          "tag": "estreias",
+          "count": 492
+        },
+        {
+          "tag": "filme completo",
+          "count": 492
+        },
+        {
+          "tag": "cr\u00edtica",
+          "count": 492
+        },
+        {
+          "tag": "ingresso.com",
+          "count": 492
+        },
+        {
+          "tag": "review",
+          "count": 492
+        },
+        {
+          "tag": "an\u00e1lise",
+          "count": 492
+        },
+        {
+          "tag": "cinema 2025",
+          "count": 492
+        },
+        {
+          "tag": "fas de cinema",
+          "count": 492
+        },
+        {
+          "tag": "ingressos de cinema",
+          "count": 492
+        },
+        {
+          "tag": "desconto cinema",
+          "count": 492
+        },
+        {
+          "tag": "conte\u00fado de cinema",
+          "count": 492
+        },
+        {
+          "tag": "movie trailers",
+          "count": 490
+        },
+        {
+          "tag": "trailer brasileiro",
+          "count": 490
+        },
+        {
+          "tag": "brasil",
+          "count": 490
+        },
+        {
+          "tag": "movie",
+          "count": 471
+        },
+        {
+          "tag": "teaser trailers",
+          "count": 470
+        },
+        {
+          "tag": "anime clip",
+          "count": 462
+        },
+        {
+          "tag": "anime moment",
+          "count": 459
+        },
+        {
+          "tag": "latino",
+          "count": 450
+        },
+        {
+          "tag": "mcu",
+          "count": 427
+        },
+        {
+          "tag": "warner",
+          "count": 421
+        },
+        {
+          "tag": "film warner",
+          "count": 412
+        },
+        {
+          "tag": "\uc601\ud654\ucd94\ucc9c",
+          "count": 410
+        },
+        {
+          "tag": "\ub514\uc988\ub2c8\ud50c\ub7ec\uc2a4",
+          "count": 409
+        },
+        {
+          "tag": "\uc601\ud654\ub9ac\ubdf0",
+          "count": 408
+        },
+        {
+          "tag": "\ub9c8\ube14",
+          "count": 407
+        },
+        {
+          "tag": "\ubb34\ube44\ub775\ud06c",
+          "count": 406
+        },
+        {
+          "tag": "\u0442\u0440\u0435\u0439\u043b\u0435\u0440\u044b",
+          "count": 405
+        },
+        {
+          "tag": "\ub9c8\ube14\uc601\ud654",
+          "count": 403
+        },
+        {
+          "tag": "\ub9c8\ube14\uc720\ud29c\ube0c",
+          "count": 403
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "2025",
+          "count": 1906
+        },
+        {
+          "token": "annonce",
+          "count": 1693
+        },
+        {
+          "token": "bande",
+          "count": 1691
+        },
+        {
+          "token": "trailer",
+          "count": 1561
+        },
+        {
+          "token": "2026",
+          "count": 1148
+        },
+        {
+          "token": "iler",
+          "count": 536
+        },
+        {
+          "token": "season",
+          "count": 520
+        },
+        {
+          "token": "teaser",
+          "count": 504
+        },
+        {
+          "token": "oficial",
+          "count": 479
+        },
+        {
+          "token": "espa",
+          "count": 452
+        },
+        {
+          "token": "dublado",
+          "count": 449
+        },
+        {
+          "token": "gorillaz",
+          "count": 390
+        },
+        {
+          "token": "temporada",
+          "count": 387
+        },
+        {
+          "token": "ladybug",
+          "count": 333
+        },
+        {
+          "token": "shorts",
+          "count": 320
+        },
+        {
+          "token": "miraculous",
+          "count": 297
+        },
+        {
+          "token": "legendado",
+          "count": 269
+        },
+        {
+          "token": "latino",
+          "count": 268
+        },
+        {
+          "token": "nouvelle",
+          "count": 252
+        },
+        {
+          "token": "que",
+          "count": 228
+        },
+        {
+          "token": "cin",
+          "count": 205
+        },
+        {
+          "token": "les",
+          "count": 192
+        },
+        {
+          "token": "machine",
+          "count": 187
+        },
+        {
+          "token": "episode",
+          "count": 185
+        },
+        {
+          "token": "6ta",
+          "count": 159
+        },
+        {
+          "token": "one",
+          "count": 145
+        },
+        {
+          "token": "film",
+          "count": 145
+        },
+        {
+          "token": "final",
+          "count": 142
+        },
+        {
+          "token": "saison",
+          "count": 142
+        },
+        {
+          "token": "est",
+          "count": 138
+        },
+        {
+          "token": "hero",
+          "count": 136
+        },
+        {
+          "token": "song",
+          "count": 134
+        },
+        {
+          "token": "love",
+          "count": 131
+        },
+        {
+          "token": "superman",
+          "count": 130
+        },
+        {
+          "token": "los",
+          "count": 130
+        },
+        {
+          "token": "man",
+          "count": 116
+        },
+        {
+          "token": "del",
+          "count": 116
+        },
+        {
+          "token": "kvn",
+          "count": 103
+        },
+        {
+          "token": "una",
+          "count": 95
+        },
+        {
+          "token": "bitez",
+          "count": 95
+        },
+        {
+          "token": "des",
+          "count": 92
+        },
+        {
+          "token": "officielle",
+          "count": 90
+        },
+        {
+          "token": "movie",
+          "count": 83
+        },
+        {
+          "token": "miraculousladybug",
+          "count": 82
+        },
+        {
+          "token": "subtitulado",
+          "count": 81
+        },
+        {
+          "token": "beetlejuice",
+          "count": 79
+        },
+        {
+          "token": "arjun",
+          "count": 78
+        },
+        {
+          "token": "murdoc",
+          "count": 75
+        },
+        {
+          "token": "russel",
+          "count": 75
+        },
+        {
+          "token": "crunchyroll",
+          "count": 74
+        }
+      ],
+      "category_name": "Film & Animation"
+    },
+    "2": {
+      "video_count": 759,
+      "views": {
+        "p25": 130640.5,
+        "p50": 430947.0,
+        "p75": 1559072.0,
+        "p90": 5172674.0
+      },
+      "likes": {
+        "p25": 3295.0,
+        "p50": 13584.0,
+        "p75": 47006.0,
+        "p90": 147588.8
+      },
+      "comments": {
+        "p25": 115.5,
+        "p50": 326.0,
+        "p75": 903.5,
+        "p90": 2060.0
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.015162719477054944,
+        "p50": 0.02636538144351604,
+        "p75": 0.04510194844600662,
+        "p90": 0.06508004607867662
+      },
+      "comment_rate": {
+        "p25": 0.0002709736826143294,
+        "p50": 0.0007296733842946491,
+        "p75": 0.0018026164148553197,
+        "p90": 0.0036264307798404283
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 36.0,
+        "p50": 53.0,
+        "p75": 75.0,
+        "p90": 93.20000000000005
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 11.0,
+        "p90": 14.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.10144927536231885,
+        "has_exclamation": 0.18181818181818182,
+        "has_digit": 0.36363636363636365,
+        "has_emoji": 0.31488801054018445,
+        "has_pipe_or_bracket": 0.07509881422924901,
+        "avg_allcaps_words": 0.8656126482213439
+      },
+      "publish_to_trend_hours": {
+        "p25": 48.28041666666667,
+        "p50": 100.64277777777778,
+        "p75": 169.38305555555556,
+        "p90": 251.04527777777793
+      },
+      "publish_hour_utc_distribution": {
+        "0": 33,
+        "1": 15,
+        "2": 17,
+        "3": 13,
+        "4": 11,
+        "5": 6,
+        "6": 13,
+        "7": 8,
+        "8": 27,
+        "9": 55,
+        "10": 61,
+        "11": 48,
+        "12": 36,
+        "13": 32,
+        "14": 31,
+        "15": 41,
+        "16": 43,
+        "17": 65,
+        "18": 49,
+        "19": 25,
+        "20": 37,
+        "21": 21,
+        "22": 15,
+        "23": 57
+      },
+      "top_tags": [
+        {
+          "tag": "car",
+          "count": 22
+        },
+        {
+          "tag": "bmw",
+          "count": 20
+        },
+        {
+          "tag": "audi",
+          "count": 19
+        },
+        {
+          "tag": "cars",
+          "count": 18
+        },
+        {
+          "tag": "auto",
+          "count": 16
+        },
+        {
+          "tag": "bugatti",
+          "count": 13
+        },
+        {
+          "tag": "tuning",
+          "count": 13
+        },
+        {
+          "tag": "\u30d0\u30a4\u30af",
+          "count": 12
+        },
+        {
+          "tag": "\uc790\ub3d9\ucc28",
+          "count": 11
+        },
+        {
+          "tag": "matt armstrong",
+          "count": 11
+        },
+        {
+          "tag": "\uc911\uace0\ucc28",
+          "count": 10
+        },
+        {
+          "tag": "mat armstrong",
+          "count": 10
+        },
+        {
+          "tag": "shorts",
+          "count": 10
+        },
+        {
+          "tag": "toyota",
+          "count": 9
+        },
+        {
+          "tag": "\u0430\u0432\u0442\u043e",
+          "count": 9
+        },
+        {
+          "tag": "ev",
+          "count": 9
+        },
+        {
+          "tag": "lamborghini",
+          "count": 9
+        },
+        {
+          "tag": "\u30c8\u30e8\u30bf",
+          "count": 9
+        },
+        {
+          "tag": "\uc218\uc785\ucc28",
+          "count": 8
+        },
+        {
+          "tag": "autos",
+          "count": 8
+        },
+        {
+          "tag": "honda",
+          "count": 8
+        },
+        {
+          "tag": "veyron",
+          "count": 8
+        },
+        {
+          "tag": "ferrari",
+          "count": 8
+        },
+        {
+          "tag": "turbo",
+          "count": 8
+        },
+        {
+          "tag": "supercars",
+          "count": 7
+        },
+        {
+          "tag": "mat armstrong new video",
+          "count": 7
+        },
+        {
+          "tag": "bike",
+          "count": 7
+        },
+        {
+          "tag": "tesla",
+          "count": 7
+        },
+        {
+          "tag": "ford",
+          "count": 7
+        },
+        {
+          "tag": "mercedes",
+          "count": 7
+        },
+        {
+          "tag": "bugatti veyron",
+          "count": 7
+        },
+        {
+          "tag": "koenigsegg",
+          "count": 7
+        },
+        {
+          "tag": "pagani",
+          "count": 7
+        },
+        {
+          "tag": "automobile",
+          "count": 7
+        },
+        {
+          "tag": "vw",
+          "count": 7
+        },
+        {
+          "tag": "diy",
+          "count": 7
+        },
+        {
+          "tag": "porsche",
+          "count": 7
+        },
+        {
+          "tag": "voiture",
+          "count": 7
+        },
+        {
+          "tag": "\u4e2d\u53e4\u8eca",
+          "count": 7
+        },
+        {
+          "tag": "wrecked",
+          "count": 6
+        },
+        {
+          "tag": "bugatti chiron",
+          "count": 6
+        },
+        {
+          "tag": "carros",
+          "count": 6
+        },
+        {
+          "tag": "supercar rebuild",
+          "count": 6
+        },
+        {
+          "tag": "mat armstrong latest video",
+          "count": 6
+        },
+        {
+          "tag": "motorcycle",
+          "count": 6
+        },
+        {
+          "tag": "motovlog",
+          "count": 6
+        },
+        {
+          "tag": "viral",
+          "count": 6
+        },
+        {
+          "tag": "dde",
+          "count": 6
+        },
+        {
+          "tag": "mansory",
+          "count": 6
+        },
+        {
+          "tag": "usa",
+          "count": 6
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "car",
+          "count": 49
+        },
+        {
+          "token": "shorts",
+          "count": 47
+        },
+        {
+          "token": "automobile",
+          "count": 42
+        },
+        {
+          "token": "auto",
+          "count": 23
+        },
+        {
+          "token": "mercedes",
+          "count": 22
+        },
+        {
+          "token": "cars",
+          "count": 20
+        },
+        {
+          "token": "mechanic",
+          "count": 20
+        },
+        {
+          "token": "ferrari",
+          "count": 20
+        },
+        {
+          "token": "bmw",
+          "count": 20
+        },
+        {
+          "token": "driver",
+          "count": 18
+        },
+        {
+          "token": "truck",
+          "count": 16
+        },
+        {
+          "token": "2026",
+          "count": 16
+        },
+        {
+          "token": "porsche",
+          "count": 15
+        },
+        {
+          "token": "que",
+          "count": 15
+        },
+        {
+          "token": "tire",
+          "count": 14
+        },
+        {
+          "token": "power",
+          "count": 14
+        },
+        {
+          "token": "supercars",
+          "count": 14
+        },
+        {
+          "token": "audi",
+          "count": 14
+        },
+        {
+          "token": "takes",
+          "count": 13
+        },
+        {
+          "token": "road",
+          "count": 13
+        },
+        {
+          "token": "can",
+          "count": 13
+        },
+        {
+          "token": "4x4",
+          "count": 12
+        },
+        {
+          "token": "offroad",
+          "count": 12
+        },
+        {
+          "token": "repair",
+          "count": 12
+        },
+        {
+          "token": "000",
+          "count": 12
+        },
+        {
+          "token": "ford",
+          "count": 12
+        },
+        {
+          "token": "carlovers",
+          "count": 11
+        },
+        {
+          "token": "funny",
+          "count": 11
+        },
+        {
+          "token": "day",
+          "count": 11
+        },
+        {
+          "token": "biker",
+          "count": 11
+        },
+        {
+          "token": "year",
+          "count": 10
+        },
+        {
+          "token": "evolution",
+          "count": 10
+        },
+        {
+          "token": "fixing",
+          "count": 10
+        },
+        {
+          "token": "flat",
+          "count": 10
+        },
+        {
+          "token": "trucks",
+          "count": 10
+        },
+        {
+          "token": "class",
+          "count": 10
+        },
+        {
+          "token": "installation",
+          "count": 10
+        },
+        {
+          "token": "bike",
+          "count": 10
+        },
+        {
+          "token": "windshield",
+          "count": 10
+        },
+        {
+          "token": "rock",
+          "count": 10
+        },
+        {
+          "token": "chip",
+          "count": 10
+        },
+        {
+          "token": "autoglass",
+          "count": 10
+        },
+        {
+          "token": "oil",
+          "count": 10
+        },
+        {
+          "token": "bad",
+          "count": 10
+        },
+        {
+          "token": "est",
+          "count": 10
+        },
+        {
+          "token": "tow",
+          "count": 9
+        },
+        {
+          "token": "shortcut",
+          "count": 9
+        },
+        {
+          "token": "through",
+          "count": 9
+        },
+        {
+          "token": "grass",
+          "count": 9
+        },
+        {
+          "token": "towtruck",
+          "count": 9
+        }
+      ],
+      "category_name": "Autos & Vehicles"
+    },
+    "10": {
+      "video_count": 44653,
+      "views": {
+        "p25": 10049.0,
+        "p50": 130537.0,
+        "p75": 706717.0,
+        "p90": 2314953.8000000003
+      },
+      "likes": {
+        "p25": 118.0,
+        "p50": 1921.0,
+        "p75": 24996.0,
+        "p90": 115024.0
+      },
+      "comments": {
+        "p25": 3.0,
+        "p50": 47.0,
+        "p75": 669.0,
+        "p90": 3363.200000000026
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.007443762043764599,
+        "p50": 0.015853495791067644,
+        "p75": 0.0527470485097724,
+        "p90": 0.12068227550683146
+      },
+      "comment_rate": {
+        "p25": 0.0001574990182350109,
+        "p50": 0.0006478387554084018,
+        "p75": 0.0018707186363931725,
+        "p90": 0.004582989237090764
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 33.0,
+        "p50": 49.0,
+        "p75": 79.0,
+        "p90": 96.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 12.0,
+        "p90": 17.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.01937159877275883,
+        "has_exclamation": 0.04241596309318523,
+        "has_digit": 0.2297270060242313,
+        "has_emoji": 0.1489709537992968,
+        "has_pipe_or_bracket": 0.5868586657111504,
+        "avg_allcaps_words": 0.8510962309363312
+      },
+      "publish_to_trend_hours": {
+        "p25": 2793.736527777778,
+        "p50": 6651.499722222222,
+        "p75": 14779.244583333333,
+        "p90": 32062.581944444475
+      },
+      "publish_hour_utc_distribution": {
+        "0": 1338,
+        "1": 850,
+        "2": 427,
+        "3": 1174,
+        "4": 1436,
+        "5": 1535,
+        "6": 700,
+        "7": 1023,
+        "8": 1646,
+        "9": 3463,
+        "10": 3099,
+        "11": 2665,
+        "12": 3265,
+        "13": 3318,
+        "14": 2996,
+        "15": 2558,
+        "16": 2049,
+        "17": 1535,
+        "18": 1656,
+        "19": 1287,
+        "20": 2798,
+        "21": 1568,
+        "22": 1037,
+        "23": 1230
+      },
+      "top_tags": [
+        {
+          "tag": "k-pop",
+          "count": 4645
+        },
+        {
+          "tag": "bts",
+          "count": 4226
+        },
+        {
+          "tag": "jin",
+          "count": 4201
+        },
+        {
+          "tag": "\ubc29\ud0c4\uc18c\ub144\ub2e8",
+          "count": 4193
+        },
+        {
+          "tag": "\uc288\uac00",
+          "count": 4193
+        },
+        {
+          "tag": "\ubc29\ud0c4",
+          "count": 4193
+        },
+        {
+          "tag": "jung kook",
+          "count": 4192
+        },
+        {
+          "tag": "bangtan",
+          "count": 4191
+        },
+        {
+          "tag": "\uc54c\uc5e0",
+          "count": 4191
+        },
+        {
+          "tag": "rm",
+          "count": 4191
+        },
+        {
+          "tag": "suga",
+          "count": 4191
+        },
+        {
+          "tag": "\uc81c\uc774\ud649",
+          "count": 4191
+        },
+        {
+          "tag": "jhope",
+          "count": 4191
+        },
+        {
+          "tag": "\uc9c0\ubbfc",
+          "count": 4191
+        },
+        {
+          "tag": "\uc815\uad6d",
+          "count": 4191
+        },
+        {
+          "tag": "j-hope",
+          "count": 4191
+        },
+        {
+          "tag": "jimin",
+          "count": 4191
+        },
+        {
+          "tag": "bts v",
+          "count": 4191
+        },
+        {
+          "tag": "auraserenity",
+          "count": 2893
+        },
+        {
+          "tag": "emotional",
+          "count": 2740
+        },
+        {
+          "tag": "indiepop",
+          "count": 2605
+        },
+        {
+          "tag": "lyrics",
+          "count": 2517
+        },
+        {
+          "tag": "laufey",
+          "count": 2427
+        },
+        {
+          "tag": "pop",
+          "count": 1880
+        },
+        {
+          "tag": "jazz",
+          "count": 1606
+        },
+        {
+          "tag": "mv",
+          "count": 1474
+        },
+        {
+          "tag": "teaser",
+          "count": 1343
+        },
+        {
+          "tag": "layvay",
+          "count": 1332
+        },
+        {
+          "tag": "shorts",
+          "count": 1307
+        },
+        {
+          "tag": "music",
+          "count": 1199
+        },
+        {
+          "tag": "music video",
+          "count": 1190
+        },
+        {
+          "tag": "kpop",
+          "count": 1173
+        },
+        {
+          "tag": "layvey",
+          "count": 1158
+        },
+        {
+          "tag": "vocal",
+          "count": 1153
+        },
+        {
+          "tag": "coffee",
+          "count": 1153
+        },
+        {
+          "tag": "books",
+          "count": 1152
+        },
+        {
+          "tag": "telugu music",
+          "count": 1146
+        },
+        {
+          "tag": "tiktok",
+          "count": 1102
+        },
+        {
+          "tag": "telugu songs",
+          "count": 1097
+        },
+        {
+          "tag": "idol",
+          "count": 1064
+        },
+        {
+          "tag": "\uc544\uc774\ub3cc",
+          "count": 1064
+        },
+        {
+          "tag": "1thek",
+          "count": 1060
+        },
+        {
+          "tag": "anirudh ravichander",
+          "count": 1027
+        },
+        {
+          "tag": "telugu movie songs",
+          "count": 1002
+        },
+        {
+          "tag": "letra",
+          "count": 996
+        },
+        {
+          "tag": "odia bhajan",
+          "count": 945
+        },
+        {
+          "tag": "new odia bhajan",
+          "count": 926
+        },
+        {
+          "tag": "starship",
+          "count": 925
+        },
+        {
+          "tag": "sidharth bhakti bhajan",
+          "count": 917
+        },
+        {
+          "tag": "best odia bhajan",
+          "count": 916
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "lyrics",
+          "count": 6063
+        },
+        {
+          "token": "song",
+          "count": 3853
+        },
+        {
+          "token": "shorts",
+          "count": 2563
+        },
+        {
+          "token": "metallica",
+          "count": 2056
+        },
+        {
+          "token": "audio",
+          "count": 1935
+        },
+        {
+          "token": "letra",
+          "count": 1675
+        },
+        {
+          "token": "hope",
+          "count": 1641
+        },
+        {
+          "token": "gorillaz",
+          "count": 1600
+        },
+        {
+          "token": "bts",
+          "count": 1577
+        },
+        {
+          "token": "2025",
+          "count": 1569
+        },
+        {
+          "token": "jin",
+          "count": 1550
+        },
+        {
+          "token": "music",
+          "count": 1288
+        },
+        {
+          "token": "love",
+          "count": 1260
+        },
+        {
+          "token": "jhope",
+          "count": 1243
+        },
+        {
+          "token": "dance",
+          "count": 1219
+        },
+        {
+          "token": "feat",
+          "count": 1111
+        },
+        {
+          "token": "tour",
+          "count": 1012
+        },
+        {
+          "token": "teaser",
+          "count": 899
+        },
+        {
+          "token": "bhajan",
+          "count": 820
+        },
+        {
+          "token": "now",
+          "count": 797
+        },
+        {
+          "token": "lyric",
+          "count": 794
+        },
+        {
+          "token": "sixtones",
+          "count": 765
+        },
+        {
+          "token": "namita",
+          "count": 735
+        },
+        {
+          "token": "agrawal",
+          "count": 730
+        },
+        {
+          "token": "2024",
+          "count": 711
+        },
+        {
+          "token": "stage",
+          "count": 710
+        },
+        {
+          "token": "jimin",
+          "count": 682
+        },
+        {
+          "token": "remix",
+          "count": 670
+        },
+        {
+          "token": "2023",
+          "count": 657
+        },
+        {
+          "token": "ver",
+          "count": 644
+        },
+        {
+          "token": "laufey",
+          "count": 643
+        },
+        {
+          "token": "take",
+          "count": 643
+        },
+        {
+          "token": "visualizer",
+          "count": 639
+        },
+        {
+          "token": "first",
+          "count": 623
+        },
+        {
+          "token": "day",
+          "count": 611
+        },
+        {
+          "token": "jukebox",
+          "count": 599
+        },
+        {
+          "token": "man",
+          "count": 568
+        },
+        {
+          "token": "souber",
+          "count": 496
+        },
+        {
+          "token": "2026",
+          "count": 483
+        },
+        {
+          "token": "lyrical",
+          "count": 459
+        },
+        {
+          "token": "special",
+          "count": 456
+        },
+        {
+          "token": "clip",
+          "count": 454
+        },
+        {
+          "token": "phonk",
+          "count": 454
+        },
+        {
+          "token": "behind",
+          "count": 451
+        },
+        {
+          "token": "sketch",
+          "count": 445
+        },
+        {
+          "token": "movie",
+          "count": 440
+        },
+        {
+          "token": "life",
+          "count": 439
+        },
+        {
+          "token": "happy",
+          "count": 428
+        },
+        {
+          "token": "telugu",
+          "count": 418
+        },
+        {
+          "token": "txt",
+          "count": 404
+        }
+      ],
+      "category_name": "Music"
+    },
+    "15": {
+      "video_count": 382,
+      "views": {
+        "p25": 445706.75,
+        "p50": 1247206.0,
+        "p75": 3142738.5,
+        "p90": 11109529.6
+      },
+      "likes": {
+        "p25": 9817.25,
+        "p50": 29036.0,
+        "p75": 82933.0,
+        "p90": 211926.00000000006
+      },
+      "comments": {
+        "p25": 138.25,
+        "p50": 348.0,
+        "p75": 1023.5,
+        "p90": 3163.8
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.019414676997586002,
+        "p50": 0.028749745579244698,
+        "p75": 0.047058798082013804,
+        "p90": 0.06521128416246887
+      },
+      "comment_rate": {
+        "p25": 0.0001285988730995321,
+        "p50": 0.0003143717474614929,
+        "p75": 0.000749114958080137,
+        "p90": 0.0013241705827788193
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 27.0,
+        "p50": 39.5,
+        "p75": 61.0,
+        "p90": 93.0
+      },
+      "title_word_count": {
+        "p25": 5.0,
+        "p50": 7.0,
+        "p75": 11.0,
+        "p90": 13.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.06282722513089005,
+        "has_exclamation": 0.0968586387434555,
+        "has_digit": 0.12827225130890052,
+        "has_emoji": 0.39528795811518325,
+        "has_pipe_or_bracket": 0.015706806282722512,
+        "avg_allcaps_words": 0.17277486910994763
+      },
+      "publish_to_trend_hours": {
+        "p25": 61.08277777777778,
+        "p50": 121.33305555555556,
+        "p75": 172.98444444444445,
+        "p90": 214.00805555555556
+      },
+      "publish_hour_utc_distribution": {
+        "0": 5,
+        "1": 19,
+        "2": 4,
+        "3": 11,
+        "4": 4,
+        "5": 13,
+        "6": 5,
+        "7": 8,
+        "8": 10,
+        "9": 29,
+        "10": 28,
+        "11": 24,
+        "12": 28,
+        "13": 16,
+        "14": 12,
+        "15": 18,
+        "16": 32,
+        "17": 25,
+        "18": 13,
+        "19": 25,
+        "20": 5,
+        "21": 16,
+        "22": 16,
+        "23": 16
+      },
+      "top_tags": [
+        {
+          "tag": "shorts",
+          "count": 26
+        },
+        {
+          "tag": "animals",
+          "count": 21
+        },
+        {
+          "tag": "heartwarming",
+          "count": 18
+        },
+        {
+          "tag": "dogs",
+          "count": 16
+        },
+        {
+          "tag": "dog",
+          "count": 14
+        },
+        {
+          "tag": "animal",
+          "count": 14
+        },
+        {
+          "tag": "pets",
+          "count": 13
+        },
+        {
+          "tag": "dog shorts",
+          "count": 11
+        },
+        {
+          "tag": "herodog",
+          "count": 10
+        },
+        {
+          "tag": "dogrescue",
+          "count": 10
+        },
+        {
+          "tag": "rescueflood",
+          "count": 10
+        },
+        {
+          "tag": "cute pets",
+          "count": 10
+        },
+        {
+          "tag": "animal rescue",
+          "count": 10
+        },
+        {
+          "tag": "youtube shorts",
+          "count": 10
+        },
+        {
+          "tag": "cute animals",
+          "count": 9
+        },
+        {
+          "tag": "cute dog",
+          "count": 9
+        },
+        {
+          "tag": "funny animals",
+          "count": 9
+        },
+        {
+          "tag": "funny",
+          "count": 8
+        },
+        {
+          "tag": "funny animal videos",
+          "count": 8
+        },
+        {
+          "tag": "adorable",
+          "count": 8
+        },
+        {
+          "tag": "funny pets",
+          "count": 8
+        },
+        {
+          "tag": "pet shorts",
+          "count": 8
+        },
+        {
+          "tag": "cat shorts",
+          "count": 8
+        },
+        {
+          "tag": "pet reactions",
+          "count": 8
+        },
+        {
+          "tag": "ai pets",
+          "count": 8
+        },
+        {
+          "tag": "viral pet videos",
+          "count": 8
+        },
+        {
+          "tag": "\uace0\uc591\uc774",
+          "count": 8
+        },
+        {
+          "tag": "\uac15\uc544\uc9c0",
+          "count": 8
+        },
+        {
+          "tag": "puppy",
+          "count": 7
+        },
+        {
+          "tag": "\u30da\u30c3\u30c8",
+          "count": 7
+        },
+        {
+          "tag": "pet",
+          "count": 7
+        },
+        {
+          "tag": "funny dogs",
+          "count": 7
+        },
+        {
+          "tag": "puppies",
+          "count": 7
+        },
+        {
+          "tag": "cats",
+          "count": 6
+        },
+        {
+          "tag": "viral shorts",
+          "count": 6
+        },
+        {
+          "tag": "nature",
+          "count": 6
+        },
+        {
+          "tag": "animais",
+          "count": 6
+        },
+        {
+          "tag": "my dog said: \u2018please be careful\u2019 \ud83e\udd79 #doglove #labradorlove #petbond #cutedog #shorts #ytshorts",
+          "count": 5
+        },
+        {
+          "tag": "funny videos",
+          "count": 5
+        },
+        {
+          "tag": "tiktok",
+          "count": 5
+        },
+        {
+          "tag": "meme",
+          "count": 5
+        },
+        {
+          "tag": "best memes",
+          "count": 5
+        },
+        {
+          "tag": "meme vine",
+          "count": 5
+        },
+        {
+          "tag": "tik tok",
+          "count": 5
+        },
+        {
+          "tag": "funny tik tok videos",
+          "count": 5
+        },
+        {
+          "tag": "funny animal",
+          "count": 5
+        },
+        {
+          "tag": "funniest videos 2025",
+          "count": 5
+        },
+        {
+          "tag": "viral",
+          "count": 5
+        },
+        {
+          "tag": "emotional video",
+          "count": 5
+        },
+        {
+          "tag": "cute",
+          "count": 5
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "shorts",
+          "count": 38
+        },
+        {
+          "token": "dog",
+          "count": 36
+        },
+        {
+          "token": "cat",
+          "count": 28
+        },
+        {
+          "token": "flood",
+          "count": 20
+        },
+        {
+          "token": "animals",
+          "count": 18
+        },
+        {
+          "token": "pets",
+          "count": 15
+        },
+        {
+          "token": "brave",
+          "count": 14
+        },
+        {
+          "token": "save",
+          "count": 14
+        },
+        {
+          "token": "him",
+          "count": 13
+        },
+        {
+          "token": "dogs",
+          "count": 12
+        },
+        {
+          "token": "animal",
+          "count": 12
+        },
+        {
+          "token": "die",
+          "count": 11
+        },
+        {
+          "token": "away",
+          "count": 11
+        },
+        {
+          "token": "jumps",
+          "count": 10
+        },
+        {
+          "token": "tiny",
+          "count": 10
+        },
+        {
+          "token": "duckling",
+          "count": 10
+        },
+        {
+          "token": "dogrescue",
+          "count": 10
+        },
+        {
+          "token": "herodog",
+          "count": 10
+        },
+        {
+          "token": "amazinganimals",
+          "count": 10
+        },
+        {
+          "token": "snow",
+          "count": 10
+        },
+        {
+          "token": "back",
+          "count": 10
+        },
+        {
+          "token": "left",
+          "count": 9
+        },
+        {
+          "token": "couldn",
+          "count": 9
+        },
+        {
+          "token": "walk",
+          "count": 9
+        },
+        {
+          "token": "gets",
+          "count": 9
+        },
+        {
+          "token": "cutedog",
+          "count": 9
+        },
+        {
+          "token": "little",
+          "count": 8
+        },
+        {
+          "token": "tail",
+          "count": 8
+        },
+        {
+          "token": "wag",
+          "count": 8
+        },
+        {
+          "token": "mama",
+          "count": 8
+        },
+        {
+          "token": "swan",
+          "count": 8
+        },
+        {
+          "token": "mate",
+          "count": 8
+        },
+        {
+          "token": "thewaterfowlsanctuary",
+          "count": 8
+        },
+        {
+          "token": "uma",
+          "count": 8
+        },
+        {
+          "token": "funny",
+          "count": 8
+        },
+        {
+          "token": "ranking",
+          "count": 8
+        },
+        {
+          "token": "part",
+          "count": 8
+        },
+        {
+          "token": "que",
+          "count": 8
+        },
+        {
+          "token": "caracal",
+          "count": 8
+        },
+        {
+          "token": "queen",
+          "count": 8
+        },
+        {
+          "token": "takes",
+          "count": 8
+        },
+        {
+          "token": "control",
+          "count": 8
+        },
+        {
+          "token": "then",
+          "count": 7
+        },
+        {
+          "token": "alarm",
+          "count": 7
+        },
+        {
+          "token": "clocks",
+          "count": 7
+        },
+        {
+          "token": "waking",
+          "count": 7
+        },
+        {
+          "token": "owners",
+          "count": 7
+        },
+        {
+          "token": "cachorro",
+          "count": 6
+        },
+        {
+          "token": "para",
+          "count": 6
+        },
+        {
+          "token": "chiropractor",
+          "count": 6
+        }
+      ],
+      "category_name": "Pets & Animals"
+    },
+    "17": {
+      "video_count": 1923,
+      "views": {
+        "p25": 176573.0,
+        "p50": 467901.0,
+        "p75": 1078222.5,
+        "p90": 2864337.2
+      },
+      "likes": {
+        "p25": 4298.0,
+        "p50": 11608.0,
+        "p75": 27934.0,
+        "p90": 86105.99999999985
+      },
+      "comments": {
+        "p25": 91.5,
+        "p50": 316.0,
+        "p75": 728.0,
+        "p90": 1541.1999999999998
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.013822495214934298,
+        "p50": 0.02617556348046885,
+        "p75": 0.038202718245911524,
+        "p90": 0.05307571409748965
+      },
+      "comment_rate": {
+        "p25": 0.00025227033886289144,
+        "p50": 0.0006945484114860884,
+        "p75": 0.0013565010105804215,
+        "p90": 0.002093986831940359
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 32.0,
+        "p50": 44.0,
+        "p75": 61.0,
+        "p90": 85.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 10.0,
+        "p90": 13.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.14872594903796152,
+        "has_exclamation": 0.2984919396775871,
+        "has_digit": 0.3926157046281851,
+        "has_emoji": 0.3031721268850754,
+        "has_pipe_or_bracket": 0.11908476339053563,
+        "avg_allcaps_words": 1.1305252210088403
+      },
+      "publish_to_trend_hours": {
+        "p25": 72.9925,
+        "p50": 189.26305555555555,
+        "p75": 4369.978888888889,
+        "p90": 9450.358944444444
+      },
+      "publish_hour_utc_distribution": {
+        "0": 134,
+        "1": 104,
+        "2": 90,
+        "3": 71,
+        "4": 41,
+        "5": 39,
+        "6": 41,
+        "7": 63,
+        "8": 64,
+        "9": 61,
+        "10": 53,
+        "11": 80,
+        "12": 71,
+        "13": 74,
+        "14": 59,
+        "15": 69,
+        "16": 68,
+        "17": 69,
+        "18": 67,
+        "19": 72,
+        "20": 59,
+        "21": 115,
+        "22": 174,
+        "23": 185
+      },
+      "top_tags": [
+        {
+          "tag": "mmg",
+          "count": 314
+        },
+        {
+          "tag": "\uc544\ud504\ub9ac\uce74\ud2f0\ube44",
+          "count": 144
+        },
+        {
+          "tag": "\uc544\ud504\ub9ac\uce74tv",
+          "count": 144
+        },
+        {
+          "tag": "afreecatv",
+          "count": 144
+        },
+        {
+          "tag": "broadcast",
+          "count": 144
+        },
+        {
+          "tag": "\uac10\uc2a4\ud2b8",
+          "count": 144
+        },
+        {
+          "tag": "\ube44\uc81c\uc774",
+          "count": 144
+        },
+        {
+          "tag": "\uae40\uc778\uc9c1",
+          "count": 144
+        },
+        {
+          "tag": "\uc778\uc9c1",
+          "count": 144
+        },
+        {
+          "tag": "\ubc29\uc1a1",
+          "count": 144
+        },
+        {
+          "tag": "bj",
+          "count": 144
+        },
+        {
+          "tag": "\uac10\ud29c\ube0c",
+          "count": 144
+        },
+        {
+          "tag": "\ucf58\ud150\uce20",
+          "count": 144
+        },
+        {
+          "tag": "\ucee8\ud150\uce20",
+          "count": 144
+        },
+        {
+          "tag": "\ube44\uac10",
+          "count": 144
+        },
+        {
+          "tag": "contents",
+          "count": 144
+        },
+        {
+          "tag": "gamst",
+          "count": 144
+        },
+        {
+          "tag": "injik",
+          "count": 144
+        },
+        {
+          "tag": "kiminjik",
+          "count": 144
+        },
+        {
+          "tag": "gamtube",
+          "count": 144
+        },
+        {
+          "tag": "bgam",
+          "count": 144
+        },
+        {
+          "tag": "football",
+          "count": 70
+        },
+        {
+          "tag": "soccer",
+          "count": 45
+        },
+        {
+          "tag": "highlights",
+          "count": 35
+        },
+        {
+          "tag": "sports",
+          "count": 32
+        },
+        {
+          "tag": "sport",
+          "count": 30
+        },
+        {
+          "tag": "\u30d7\u30ed\u30b9\u30d4a",
+          "count": 30
+        },
+        {
+          "tag": "olympics",
+          "count": 29
+        },
+        {
+          "tag": "mma",
+          "count": 29
+        },
+        {
+          "tag": "futebol",
+          "count": 28
+        },
+        {
+          "tag": "ufc",
+          "count": 27
+        },
+        {
+          "tag": "premier league",
+          "count": 27
+        },
+        {
+          "tag": "champions league",
+          "count": 26
+        },
+        {
+          "tag": "nba",
+          "count": 24
+        },
+        {
+          "tag": "shorts",
+          "count": 22
+        },
+        {
+          "tag": "volleyball",
+          "count": 20
+        },
+        {
+          "tag": "real madrid",
+          "count": 20
+        },
+        {
+          "tag": "\u30d7\u30ed\u91ce\u7403",
+          "count": 20
+        },
+        {
+          "tag": "boxing",
+          "count": 19
+        },
+        {
+          "tag": "basketball",
+          "count": 19
+        },
+        {
+          "tag": "milano cortina 2026",
+          "count": 18
+        },
+        {
+          "tag": "spike volleyball",
+          "count": 18
+        },
+        {
+          "tag": "flamengo",
+          "count": 18
+        },
+        {
+          "tag": "world cup",
+          "count": 17
+        },
+        {
+          "tag": "ucl",
+          "count": 17
+        },
+        {
+          "tag": "arsenal",
+          "count": 16
+        },
+        {
+          "tag": "psg",
+          "count": 15
+        },
+        {
+          "tag": "futbol",
+          "count": 15
+        },
+        {
+          "tag": "\u30d7\u30ed\u30b9\u30d4",
+          "count": 15
+        },
+        {
+          "tag": "\u30d7\u30ed\u91ce\u7403\u30b9\u30d4\u30ea\u30c3\u30c4",
+          "count": 15
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "wheel",
+          "count": 129
+        },
+        {
+          "token": "shorts",
+          "count": 111
+        },
+        {
+          "token": "football",
+          "count": 90
+        },
+        {
+          "token": "lemino",
+          "count": 78
+        },
+        {
+          "token": "madden",
+          "count": 72
+        },
+        {
+          "token": "boxing",
+          "count": 67
+        },
+        {
+          "token": "nfl",
+          "count": 63
+        },
+        {
+          "token": "team",
+          "count": 60
+        },
+        {
+          "token": "cut",
+          "count": 55
+        },
+        {
+          "token": "game",
+          "count": 54
+        },
+        {
+          "token": "mut",
+          "count": 53
+        },
+        {
+          "token": "can",
+          "count": 52
+        },
+        {
+          "token": "2026",
+          "count": 50
+        },
+        {
+          "token": "college",
+          "count": 45
+        },
+        {
+          "token": "futebol",
+          "count": 39
+        },
+        {
+          "token": "best",
+          "count": 39
+        },
+        {
+          "token": "got",
+          "count": 36
+        },
+        {
+          "token": "highlights",
+          "count": 36
+        },
+        {
+          "token": "phoenix",
+          "count": 36
+        },
+        {
+          "token": "battle",
+          "count": 36
+        },
+        {
+          "token": "nba",
+          "count": 34
+        },
+        {
+          "token": "2025",
+          "count": 33
+        },
+        {
+          "token": "ronaldo",
+          "count": 32
+        },
+        {
+          "token": "season",
+          "count": 32
+        },
+        {
+          "token": "first",
+          "count": 30
+        },
+        {
+          "token": "player",
+          "count": 30
+        },
+        {
+          "token": "double",
+          "count": 28
+        },
+        {
+          "token": "sports",
+          "count": 26
+        },
+        {
+          "token": "ball",
+          "count": 26
+        },
+        {
+          "token": "most",
+          "count": 25
+        },
+        {
+          "token": "world",
+          "count": 25
+        },
+        {
+          "token": "road",
+          "count": 25
+        },
+        {
+          "token": "super",
+          "count": 24
+        },
+        {
+          "token": "ever",
+          "count": 23
+        },
+        {
+          "token": "glory",
+          "count": 23
+        },
+        {
+          "token": "real",
+          "count": 22
+        },
+        {
+          "token": "rebuilt",
+          "count": 22
+        },
+        {
+          "token": "year",
+          "count": 21
+        },
+        {
+          "token": "name",
+          "count": 21
+        },
+        {
+          "token": "insane",
+          "count": 20
+        },
+        {
+          "token": "futbol",
+          "count": 20
+        },
+        {
+          "token": "playoffs",
+          "count": 20
+        },
+        {
+          "token": "flamengo",
+          "count": 19
+        },
+        {
+          "token": "one",
+          "count": 19
+        },
+        {
+          "token": "all",
+          "count": 19
+        },
+        {
+          "token": "ufc",
+          "count": 19
+        },
+        {
+          "token": "wbo",
+          "count": 19
+        },
+        {
+          "token": "league",
+          "count": 19
+        },
+        {
+          "token": "final",
+          "count": 18
+        },
+        {
+          "token": "challenge",
+          "count": 18
+        }
+      ],
+      "category_name": "Sports"
+    },
+    "19": {
+      "video_count": 181,
+      "views": {
+        "p25": 71670.0,
+        "p50": 685937.0,
+        "p75": 2399697.0,
+        "p90": 6090397.0
+      },
+      "likes": {
+        "p25": 3819.0,
+        "p50": 19635.0,
+        "p75": 108578.0,
+        "p90": 355849.0
+      },
+      "comments": {
+        "p25": 162.0,
+        "p50": 459.0,
+        "p75": 1519.0,
+        "p90": 3416.0
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.017301674949383398,
+        "p50": 0.04066182537088062,
+        "p75": 0.06528357048023925,
+        "p90": 0.09385999890634705
+      },
+      "comment_rate": {
+        "p25": 0.000326040193617715,
+        "p50": 0.0006983467047779907,
+        "p75": 0.0013223364212914426,
+        "p90": 0.004500479922106015
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 29.0,
+        "p50": 43.0,
+        "p75": 59.0,
+        "p90": 86.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 11.0,
+        "p90": 14.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.11602209944751381,
+        "has_exclamation": 0.15469613259668508,
+        "has_digit": 0.2596685082872928,
+        "has_emoji": 0.425414364640884,
+        "has_pipe_or_bracket": 0.12154696132596685,
+        "avg_allcaps_words": 0.5248618784530387
+      },
+      "publish_to_trend_hours": {
+        "p25": 81.35416666666667,
+        "p50": 162.49194444444444,
+        "p75": 3826.4827777777778,
+        "p90": 13892.700277777827
+      },
+      "publish_hour_utc_distribution": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "4": 9,
+        "5": 2,
+        "6": 2,
+        "7": 3,
+        "8": 14,
+        "9": 13,
+        "10": 3,
+        "11": 6,
+        "12": 5,
+        "13": 11,
+        "14": 25,
+        "15": 16,
+        "16": 8,
+        "17": 9,
+        "18": 20,
+        "19": 10,
+        "20": 12,
+        "21": 1,
+        "22": 3,
+        "23": 1
+      },
+      "top_tags": [
+        {
+          "tag": "\uce58\uc9c0\uc9c1",
+          "count": 31
+        },
+        {
+          "tag": "\uc2a4\ud2b8\ub9ac\uba38",
+          "count": 31
+        },
+        {
+          "tag": "\uc724\uac00\ub188",
+          "count": 31
+        },
+        {
+          "tag": "\uadfc\uac00\ub188",
+          "count": 30
+        },
+        {
+          "tag": "\uc724\uc9c4\uc11d",
+          "count": 21
+        },
+        {
+          "tag": "\ud749\uac00",
+          "count": 16
+        },
+        {
+          "tag": "\uacf5\ud3ec",
+          "count": 16
+        },
+        {
+          "tag": "\uad6d\ud1a0\ub300\uc7a5\uc815",
+          "count": 15
+        },
+        {
+          "tag": "\ud3d0\uad50",
+          "count": 15
+        },
+        {
+          "tag": "\ub2f4\ub825",
+          "count": 15
+        },
+        {
+          "tag": "\ub2f4\ub825\ud14c\uc2a4\ud2b8",
+          "count": 15
+        },
+        {
+          "tag": "\ud0d0\ud5d8",
+          "count": 14
+        },
+        {
+          "tag": "\ubb34\uc11c\uc6b4",
+          "count": 14
+        },
+        {
+          "tag": "\ud749\uac00\uccb4\ud5d8",
+          "count": 14
+        },
+        {
+          "tag": "\ud749\uac00\ud0d0\ud5d8",
+          "count": 14
+        },
+        {
+          "tag": "\ud14c\uc2a4\ud2b8",
+          "count": 13
+        },
+        {
+          "tag": "\ud3d0\uad50\uc54c\uc544\ubcf4\uae30",
+          "count": 13
+        },
+        {
+          "tag": "vlog",
+          "count": 9
+        },
+        {
+          "tag": "elmariana",
+          "count": 6
+        },
+        {
+          "tag": "el mariana",
+          "count": 6
+        },
+        {
+          "tag": "travel vlog",
+          "count": 5
+        },
+        {
+          "tag": "travel video",
+          "count": 5
+        },
+        {
+          "tag": "mariana",
+          "count": 4
+        },
+        {
+          "tag": "vlogs",
+          "count": 4
+        },
+        {
+          "tag": "fortnite",
+          "count": 4
+        },
+        {
+          "tag": "brainrot",
+          "count": 4
+        },
+        {
+          "tag": "elmariana vlog",
+          "count": 3
+        },
+        {
+          "tag": "google",
+          "count": 3
+        },
+        {
+          "tag": "google oficinas",
+          "count": 3
+        },
+        {
+          "tag": "japon",
+          "count": 3
+        },
+        {
+          "tag": "rtgame",
+          "count": 3
+        },
+        {
+          "tag": "rt",
+          "count": 3
+        },
+        {
+          "tag": "game",
+          "count": 3
+        },
+        {
+          "tag": "rtgames",
+          "count": 3
+        },
+        {
+          "tag": "rtgaming",
+          "count": 3
+        },
+        {
+          "tag": "rt games",
+          "count": 3
+        },
+        {
+          "tag": "rtgamecrowd",
+          "count": 3
+        },
+        {
+          "tag": "rt gaming",
+          "count": 3
+        },
+        {
+          "tag": "rt game",
+          "count": 3
+        },
+        {
+          "tag": "rtgame twitch",
+          "count": 3
+        },
+        {
+          "tag": "rtgame japan",
+          "count": 3
+        },
+        {
+          "tag": "nintendo world",
+          "count": 3
+        },
+        {
+          "tag": "japan vlog",
+          "count": 3
+        },
+        {
+          "tag": "japan trip",
+          "count": 3
+        },
+        {
+          "tag": "tokyo vlog",
+          "count": 3
+        },
+        {
+          "tag": "osaka vlog",
+          "count": 3
+        },
+        {
+          "tag": "kyoto vlog",
+          "count": 3
+        },
+        {
+          "tag": "japan holiday",
+          "count": 3
+        },
+        {
+          "tag": "nintendo world mario",
+          "count": 3
+        },
+        {
+          "tag": "sanrio cafe",
+          "count": 3
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "shorts",
+          "count": 33
+        },
+        {
+          "token": "hotel",
+          "count": 9
+        },
+        {
+          "token": "tour",
+          "count": 8
+        },
+        {
+          "token": "him",
+          "count": 8
+        },
+        {
+          "token": "japanese",
+          "count": 7
+        },
+        {
+          "token": "hackers",
+          "count": 6
+        },
+        {
+          "token": "opened",
+          "count": 6
+        },
+        {
+          "token": "doors",
+          "count": 6
+        },
+        {
+          "token": "pen",
+          "count": 6
+        },
+        {
+          "token": "nypd",
+          "count": 6
+        },
+        {
+          "token": "pakistan",
+          "count": 6
+        },
+        {
+          "token": "went",
+          "count": 6
+        },
+        {
+          "token": "home",
+          "count": 6
+        },
+        {
+          "token": "farmers",
+          "count": 5
+        },
+        {
+          "token": "put",
+          "count": 5
+        },
+        {
+          "token": "magnets",
+          "count": 5
+        },
+        {
+          "token": "inside",
+          "count": 5
+        },
+        {
+          "token": "cows",
+          "count": 5
+        },
+        {
+          "token": "first",
+          "count": 5
+        },
+        {
+          "token": "should",
+          "count": 5
+        },
+        {
+          "token": "always",
+          "count": 5
+        },
+        {
+          "token": "phone",
+          "count": 5
+        },
+        {
+          "token": "americas",
+          "count": 5
+        },
+        {
+          "token": "motorcycle",
+          "count": 5
+        },
+        {
+          "token": "little",
+          "count": 4
+        },
+        {
+          "token": "boys",
+          "count": 4
+        },
+        {
+          "token": "pros",
+          "count": 4
+        },
+        {
+          "token": "wins",
+          "count": 4
+        },
+        {
+          "token": "scoring",
+          "count": 4
+        },
+        {
+          "token": "challenge",
+          "count": 4
+        },
+        {
+          "token": "class",
+          "count": 4
+        },
+        {
+          "token": "better",
+          "count": 4
+        },
+        {
+          "token": "than",
+          "count": 4
+        },
+        {
+          "token": "car",
+          "count": 4
+        },
+        {
+          "token": "hint",
+          "count": 4
+        },
+        {
+          "token": "wait",
+          "count": 4
+        },
+        {
+          "token": "till",
+          "count": 4
+        },
+        {
+          "token": "see",
+          "count": 4
+        },
+        {
+          "token": "number",
+          "count": 4
+        },
+        {
+          "token": "snakes",
+          "count": 4
+        },
+        {
+          "token": "animals",
+          "count": 4
+        },
+        {
+          "token": "bites",
+          "count": 4
+        },
+        {
+          "token": "going",
+          "count": 4
+        },
+        {
+          "token": "eat",
+          "count": 4
+        },
+        {
+          "token": "set",
+          "count": 4
+        },
+        {
+          "token": "free",
+          "count": 4
+        },
+        {
+          "token": "lamborghini",
+          "count": 4
+        },
+        {
+          "token": "fell",
+          "count": 4
+        },
+        {
+          "token": "ditch",
+          "count": 4
+        },
+        {
+          "token": "customization",
+          "count": 4
+        }
+      ],
+      "category_name": "Travel & Events"
+    },
+    "20": {
+      "video_count": 76189,
+      "views": {
+        "p25": 115830.0,
+        "p50": 323498.0,
+        "p75": 981158.0,
+        "p90": 2861298.6
+      },
+      "likes": {
+        "p25": 2340.0,
+        "p50": 7451.0,
+        "p75": 23288.0,
+        "p90": 81009.2
+      },
+      "comments": {
+        "p25": 90.0,
+        "p50": 314.0,
+        "p75": 969.0,
+        "p90": 2814.199999999997
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.013489155652830709,
+        "p50": 0.023547187023390394,
+        "p75": 0.04099824969673176,
+        "p90": 0.06046924714967924
+      },
+      "comment_rate": {
+        "p25": 0.0004452891802950057,
+        "p50": 0.0009843089572115107,
+        "p75": 0.0019400967328510243,
+        "p90": 0.0035757119685109625
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 34.0,
+        "p50": 48.0,
+        "p75": 64.0,
+        "p90": 80.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 11.0,
+        "p90": 14.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.07141450865610521,
+        "has_exclamation": 0.2758272191523711,
+        "has_digit": 0.38014674034309415,
+        "has_emoji": 0.18656236464581502,
+        "has_pipe_or_bracket": 0.2251899880560186,
+        "avg_allcaps_words": 2.28026355510638
+      },
+      "publish_to_trend_hours": {
+        "p25": 2264.986388888889,
+        "p50": 5528.921666666667,
+        "p75": 12865.75,
+        "p90": 25837.117500000015
+      },
+      "publish_hour_utc_distribution": {
+        "0": 1454,
+        "1": 1483,
+        "2": 1263,
+        "3": 1435,
+        "4": 1063,
+        "5": 922,
+        "6": 1183,
+        "7": 2448,
+        "8": 4068,
+        "9": 4385,
+        "10": 3719,
+        "11": 4610,
+        "12": 5187,
+        "13": 4483,
+        "14": 4232,
+        "15": 6947,
+        "16": 5337,
+        "17": 4542,
+        "18": 2979,
+        "19": 2818,
+        "20": 2612,
+        "21": 3635,
+        "22": 3239,
+        "23": 2145
+      },
+      "top_tags": [
+        {
+          "tag": "minecraft",
+          "count": 10184
+        },
+        {
+          "tag": "roblox",
+          "count": 6943
+        },
+        {
+          "tag": "gameplay",
+          "count": 4630
+        },
+        {
+          "tag": "gaming",
+          "count": 4584
+        },
+        {
+          "tag": "mobile game",
+          "count": 4184
+        },
+        {
+          "tag": "game",
+          "count": 3732
+        },
+        {
+          "tag": "brawl stars",
+          "count": 3572
+        },
+        {
+          "tag": "funny",
+          "count": 3448
+        },
+        {
+          "tag": "\u043c\u0430\u0439\u043d\u043a\u0440\u0430\u0444\u0442",
+          "count": 2667
+        },
+        {
+          "tag": "fortnite",
+          "count": 2613
+        },
+        {
+          "tag": "games",
+          "count": 2373
+        },
+        {
+          "tag": "supercell game",
+          "count": 2341
+        },
+        {
+          "tag": "battle royale",
+          "count": 2320
+        },
+        {
+          "tag": "mobile strategy game",
+          "count": 2287
+        },
+        {
+          "tag": "\u5b9f\u6cc1",
+          "count": 2280
+        },
+        {
+          "tag": "mobile rpg",
+          "count": 2251
+        },
+        {
+          "tag": "\u30b2\u30fc\u30e0",
+          "count": 2114
+        },
+        {
+          "tag": "mobile battle royale",
+          "count": 2044
+        },
+        {
+          "tag": "steal a brainrot",
+          "count": 1866
+        },
+        {
+          "tag": "android",
+          "count": 1835
+        },
+        {
+          "tag": "music",
+          "count": 1791
+        },
+        {
+          "tag": "fun",
+          "count": 1789
+        },
+        {
+          "tag": "ios",
+          "count": 1780
+        },
+        {
+          "tag": "music game",
+          "count": 1763
+        },
+        {
+          "tag": "my singing monsters",
+          "count": 1762
+        },
+        {
+          "tag": "msm",
+          "count": 1762
+        },
+        {
+          "tag": "dawn of fire",
+          "count": 1762
+        },
+        {
+          "tag": "mobile gaming",
+          "count": 1761
+        },
+        {
+          "tag": "sim game",
+          "count": 1761
+        },
+        {
+          "tag": "apps",
+          "count": 1760
+        },
+        {
+          "tag": "mammott",
+          "count": 1760
+        },
+        {
+          "tag": "furcorn",
+          "count": 1760
+        },
+        {
+          "tag": "wublins",
+          "count": 1760
+        },
+        {
+          "tag": "ethereals",
+          "count": 1760
+        },
+        {
+          "tag": "dof",
+          "count": 1760
+        },
+        {
+          "tag": "msmyt",
+          "count": 1760
+        },
+        {
+          "tag": "ipad game",
+          "count": 1760
+        },
+        {
+          "tag": "iphone game",
+          "count": 1760
+        },
+        {
+          "tag": "pompom",
+          "count": 1760
+        },
+        {
+          "tag": "free game",
+          "count": 1760
+        },
+        {
+          "tag": "collector game",
+          "count": 1760
+        },
+        {
+          "tag": "worldbuilder",
+          "count": 1760
+        },
+        {
+          "tag": "big blue bubble",
+          "count": 1760
+        },
+        {
+          "tag": "shorts",
+          "count": 1722
+        },
+        {
+          "tag": "pubg",
+          "count": 1661
+        },
+        {
+          "tag": "deutsch",
+          "count": 1635
+        },
+        {
+          "tag": "pc",
+          "count": 1575
+        },
+        {
+          "tag": "video games",
+          "count": 1514
+        },
+        {
+          "tag": "caseoh",
+          "count": 1504
+        },
+        {
+          "tag": "caseohgames",
+          "count": 1504
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "minecraft",
+          "count": 6006
+        },
+        {
+          "token": "roblox",
+          "count": 3702
+        },
+        {
+          "token": "brawl",
+          "count": 3385
+        },
+        {
+          "token": "brainrot",
+          "count": 3224
+        },
+        {
+          "token": "stars",
+          "count": 2768
+        },
+        {
+          "token": "shorts",
+          "count": 1962
+        },
+        {
+          "token": "game",
+          "count": 1834
+        },
+        {
+          "token": "steal",
+          "count": 1801
+        },
+        {
+          "token": "trailer",
+          "count": 1713
+        },
+        {
+          "token": "sur",
+          "count": 1463
+        },
+        {
+          "token": "2025",
+          "count": 1449
+        },
+        {
+          "token": "gameplay",
+          "count": 1341
+        },
+        {
+          "token": "ich",
+          "count": 1318
+        },
+        {
+          "token": "monsters",
+          "count": 1168
+        },
+        {
+          "token": "100",
+          "count": 1162
+        },
+        {
+          "token": "part",
+          "count": 1130
+        },
+        {
+          "token": "singing",
+          "count": 1008
+        },
+        {
+          "token": "brainrots",
+          "count": 995
+        },
+        {
+          "token": "gta",
+          "count": 958
+        },
+        {
+          "token": "000",
+          "count": 848
+        },
+        {
+          "token": "monster",
+          "count": 843
+        },
+        {
+          "token": "day",
+          "count": 818
+        },
+        {
+          "token": "2026",
+          "count": 803
+        },
+        {
+          "token": "jynxzi",
+          "count": 802
+        },
+        {
+          "token": "dans",
+          "count": 789
+        },
+        {
+          "token": "animation",
+          "count": 773
+        },
+        {
+          "token": "les",
+          "count": 757
+        },
+        {
+          "token": "que",
+          "count": 737
+        },
+        {
+          "token": "bungulate",
+          "count": 729
+        },
+        {
+          "token": "update",
+          "count": 728
+        },
+        {
+          "token": "die",
+          "count": 711
+        },
+        {
+          "token": "gaming",
+          "count": 711
+        },
+        {
+          "token": "world",
+          "count": 655
+        },
+        {
+          "token": "arc",
+          "count": 643
+        },
+        {
+          "token": "raiders",
+          "count": 627
+        },
+        {
+          "token": "das",
+          "count": 620
+        },
+        {
+          "token": "admin",
+          "count": 609
+        },
+        {
+          "token": "mysingingmonsters",
+          "count": 605
+        },
+        {
+          "token": "completo",
+          "count": 599
+        },
+        {
+          "token": "evil",
+          "count": 597
+        },
+        {
+          "token": "time",
+          "count": 588
+        },
+        {
+          "token": "cotw",
+          "count": 580
+        },
+        {
+          "token": "secret",
+          "count": 575
+        },
+        {
+          "token": "season",
+          "count": 575
+        },
+        {
+          "token": "all",
+          "count": 569
+        },
+        {
+          "token": "con",
+          "count": 566
+        },
+        {
+          "token": "bgmi",
+          "count": 563
+        },
+        {
+          "token": "est",
+          "count": 560
+        },
+        {
+          "token": "jogo",
+          "count": 555
+        },
+        {
+          "token": "der",
+          "count": 555
+        }
+      ],
+      "category_name": "Gaming"
+    },
+    "22": {
+      "video_count": 11570,
+      "views": {
+        "p25": 32138.0,
+        "p50": 234823.0,
+        "p75": 1234704.25,
+        "p90": 3878288.100000001
+      },
+      "likes": {
+        "p25": 684.25,
+        "p50": 5503.0,
+        "p75": 31608.5,
+        "p90": 118132.90000000001
+      },
+      "comments": {
+        "p25": 24.0,
+        "p50": 119.0,
+        "p75": 470.75,
+        "p90": 1250.300000000001
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.012237831290403275,
+        "p50": 0.02610000394856338,
+        "p75": 0.04361467797753293,
+        "p90": 0.06825403571510895
+      },
+      "comment_rate": {
+        "p25": 0.00012067255676933958,
+        "p50": 0.00044786814761734145,
+        "p75": 0.0014569236248259787,
+        "p90": 0.003981376154069998
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 27.0,
+        "p50": 43.5,
+        "p75": 65.0,
+        "p90": 91.0
+      },
+      "title_word_count": {
+        "p25": 5.0,
+        "p50": 7.0,
+        "p75": 10.0,
+        "p90": 14.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.0550561797752809,
+        "has_exclamation": 0.0763180639585134,
+        "has_digit": 0.1926534140017286,
+        "has_emoji": 0.23457216940363007,
+        "has_pipe_or_bracket": 0.3082973206568712,
+        "avg_allcaps_words": 0.5466724286949006
+      },
+      "publish_to_trend_hours": {
+        "p25": 103.83333333333333,
+        "p50": 344.15194444444444,
+        "p75": 5433.995555555555,
+        "p90": 17457.536666666667
+      },
+      "publish_hour_utc_distribution": {
+        "0": 303,
+        "1": 284,
+        "2": 224,
+        "3": 270,
+        "4": 264,
+        "5": 242,
+        "6": 205,
+        "7": 246,
+        "8": 305,
+        "9": 435,
+        "10": 439,
+        "11": 972,
+        "12": 423,
+        "13": 514,
+        "14": 828,
+        "15": 570,
+        "16": 733,
+        "17": 640,
+        "18": 649,
+        "19": 1031,
+        "20": 842,
+        "21": 451,
+        "22": 358,
+        "23": 342
+      },
+      "top_tags": [
+        {
+          "tag": "anil rawat new song",
+          "count": 611
+        },
+        {
+          "tag": "tjr bootcamp",
+          "count": 468
+        },
+        {
+          "tag": "tjr",
+          "count": 406
+        },
+        {
+          "tag": "regional mexicano",
+          "count": 350
+        },
+        {
+          "tag": "corridos tumbados",
+          "count": 341
+        },
+        {
+          "tag": "mexsun",
+          "count": 340
+        },
+        {
+          "tag": "m\u00fasica regional mexicana",
+          "count": 340
+        },
+        {
+          "tag": "mohit love song",
+          "count": 318
+        },
+        {
+          "tag": "hindi song",
+          "count": 316
+        },
+        {
+          "tag": "love song",
+          "count": 307
+        },
+        {
+          "tag": "new sad song",
+          "count": 304
+        },
+        {
+          "tag": "anil rawat sad song",
+          "count": 302
+        },
+        {
+          "tag": "\u092a\u093e\u092f\u0932 \u0915\u0940 \u0916\u0928\u0915 \u0938\u0947 \u091c\u0917\u0947\u0917\u0947 \u0938\u091c\u0928\u093e",
+          "count": 294
+        },
+        {
+          "tag": "payal ki khanak anil rawat song",
+          "count": 294
+        },
+        {
+          "tag": "goli nid ki de aaiyo",
+          "count": 294
+        },
+        {
+          "tag": "mohit love payal ki khanak",
+          "count": 294
+        },
+        {
+          "tag": "tranding love song",
+          "count": 294
+        },
+        {
+          "tag": "anil rawat hit song",
+          "count": 294
+        },
+        {
+          "tag": "bhaigiri music",
+          "count": 293
+        },
+        {
+          "tag": "\uac10\uc2a4\ud2b8",
+          "count": 292
+        },
+        {
+          "tag": "bj",
+          "count": 292
+        },
+        {
+          "tag": "hit song hindi",
+          "count": 292
+        },
+        {
+          "tag": "\uc544\ud504\ub9ac\uce74\ud2f0\ube44",
+          "count": 291
+        },
+        {
+          "tag": "\uc544\ud504\ub9ac\uce74tv",
+          "count": 291
+        },
+        {
+          "tag": "afreecatv",
+          "count": 291
+        },
+        {
+          "tag": "broadcast",
+          "count": 291
+        },
+        {
+          "tag": "\ube44\uc81c\uc774",
+          "count": 291
+        },
+        {
+          "tag": "\uae40\uc778\uc9c1",
+          "count": 291
+        },
+        {
+          "tag": "\uc778\uc9c1",
+          "count": 291
+        },
+        {
+          "tag": "\ubc29\uc1a1",
+          "count": 291
+        },
+        {
+          "tag": "\uac10\ud29c\ube0c",
+          "count": 291
+        },
+        {
+          "tag": "\ucf58\ud150\uce20",
+          "count": 291
+        },
+        {
+          "tag": "\ucee8\ud150\uce20",
+          "count": 291
+        },
+        {
+          "tag": "\ube44\uac10",
+          "count": 291
+        },
+        {
+          "tag": "contents",
+          "count": 291
+        },
+        {
+          "tag": "gamst",
+          "count": 291
+        },
+        {
+          "tag": "injik",
+          "count": 291
+        },
+        {
+          "tag": "kiminjik",
+          "count": 291
+        },
+        {
+          "tag": "gamtube",
+          "count": 291
+        },
+        {
+          "tag": "bgam",
+          "count": 291
+        },
+        {
+          "tag": "kajal hathrasi new song",
+          "count": 280
+        },
+        {
+          "tag": "so jave sajna",
+          "count": 271
+        },
+        {
+          "tag": "payal ki khanak official video",
+          "count": 268
+        },
+        {
+          "tag": "payal ki khanak se jagege sajna",
+          "count": 268
+        },
+        {
+          "tag": "goli need ki anil rawat",
+          "count": 268
+        },
+        {
+          "tag": "nind ki goli anil rawat",
+          "count": 258
+        },
+        {
+          "tag": "goli need ki de aiyo",
+          "count": 256
+        },
+        {
+          "tag": "ict",
+          "count": 243
+        },
+        {
+          "tag": "tjr trades",
+          "count": 234
+        },
+        {
+          "tag": "how to learn forex",
+          "count": 234
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "letra",
+          "count": 1128
+        },
+        {
+          "token": "shorts",
+          "count": 879
+        },
+        {
+          "token": "song",
+          "count": 477
+        },
+        {
+          "token": "day",
+          "count": 387
+        },
+        {
+          "token": "anil",
+          "count": 374
+        },
+        {
+          "token": "rawat",
+          "count": 374
+        },
+        {
+          "token": "hungria",
+          "count": 361
+        },
+        {
+          "token": "dalete",
+          "count": 360
+        },
+        {
+          "token": "cover",
+          "count": 360
+        },
+        {
+          "token": "trading",
+          "count": 346
+        },
+        {
+          "token": "music",
+          "count": 346
+        },
+        {
+          "token": "funny",
+          "count": 339
+        },
+        {
+          "token": "kajal",
+          "count": 322
+        },
+        {
+          "token": "payal",
+          "count": 306
+        },
+        {
+          "token": "khanak",
+          "count": 303
+        },
+        {
+          "token": "performance",
+          "count": 287
+        },
+        {
+          "token": "love",
+          "count": 285
+        },
+        {
+          "token": "mohit",
+          "count": 270
+        },
+        {
+          "token": "que",
+          "count": 260
+        },
+        {
+          "token": "hindi",
+          "count": 260
+        },
+        {
+          "token": "bhaigiri",
+          "count": 229
+        },
+        {
+          "token": "viral",
+          "count": 223
+        },
+        {
+          "token": "lyrics",
+          "count": 222
+        },
+        {
+          "token": "fyp",
+          "count": 206
+        },
+        {
+          "token": "xezzo",
+          "count": 205
+        },
+        {
+          "token": "making",
+          "count": 178
+        },
+        {
+          "token": "humor",
+          "count": 155
+        },
+        {
+          "token": "pov",
+          "count": 152
+        },
+        {
+          "token": "dog",
+          "count": 139
+        },
+        {
+          "token": "mix",
+          "count": 133
+        },
+        {
+          "token": "comedy",
+          "count": 131
+        },
+        {
+          "token": "original",
+          "count": 126
+        },
+        {
+          "token": "trending",
+          "count": 125
+        },
+        {
+          "token": "por",
+          "count": 122
+        },
+        {
+          "token": "all",
+          "count": 120
+        },
+        {
+          "token": "crazy",
+          "count": 120
+        },
+        {
+          "token": "baby",
+          "count": 114
+        },
+        {
+          "token": "2026",
+          "count": 112
+        },
+        {
+          "token": "mysingingmonsters",
+          "count": 110
+        },
+        {
+          "token": "feat",
+          "count": 109
+        },
+        {
+          "token": "anshu",
+          "count": 109
+        },
+        {
+          "token": "foryou",
+          "count": 107
+        },
+        {
+          "token": "msm",
+          "count": 105
+        },
+        {
+          "token": "losing",
+          "count": 102
+        },
+        {
+          "token": "best",
+          "count": 89
+        },
+        {
+          "token": "life",
+          "count": 89
+        },
+        {
+          "token": "vlog",
+          "count": 88
+        },
+        {
+          "token": "los",
+          "count": 87
+        },
+        {
+          "token": "can",
+          "count": 84
+        },
+        {
+          "token": "con",
+          "count": 83
+        }
+      ],
+      "category_name": "People & Blogs"
+    },
+    "23": {
+      "video_count": 894,
+      "views": {
+        "p25": 347761.25,
+        "p50": 896837.5,
+        "p75": 1976340.0,
+        "p90": 4449278.300000001
+      },
+      "likes": {
+        "p25": 9827.25,
+        "p50": 30257.5,
+        "p75": 75785.75,
+        "p90": 179509.6
+      },
+      "comments": {
+        "p25": 121.0,
+        "p50": 349.0,
+        "p75": 1081.25,
+        "p90": 2765.8000000000006
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.0215459999457647,
+        "p50": 0.037612239241927525,
+        "p75": 0.05658855381977872,
+        "p90": 0.07909038653360836
+      },
+      "comment_rate": {
+        "p25": 0.00020225753909310833,
+        "p50": 0.0004762261001447093,
+        "p75": 0.0010385207250630133,
+        "p90": 0.0023282028094128993
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 26.0,
+        "p50": 40.0,
+        "p75": 62.0,
+        "p90": 85.0
+      },
+      "title_word_count": {
+        "p25": 5.0,
+        "p50": 7.0,
+        "p75": 10.0,
+        "p90": 13.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.087248322147651,
+        "has_exclamation": 0.09843400447427293,
+        "has_digit": 0.17114093959731544,
+        "has_emoji": 0.3042505592841163,
+        "has_pipe_or_bracket": 0.10626398210290827,
+        "avg_allcaps_words": 0.7662192393736018
+      },
+      "publish_to_trend_hours": {
+        "p25": 47.24111111111111,
+        "p50": 110.99722222222222,
+        "p75": 226.59277777777777,
+        "p90": 15613.075444444445
+      },
+      "publish_hour_utc_distribution": {
+        "0": 32,
+        "1": 25,
+        "2": 21,
+        "3": 16,
+        "4": 34,
+        "5": 26,
+        "6": 18,
+        "7": 27,
+        "8": 23,
+        "9": 62,
+        "10": 32,
+        "11": 45,
+        "12": 46,
+        "13": 50,
+        "14": 47,
+        "15": 35,
+        "16": 58,
+        "17": 81,
+        "18": 43,
+        "19": 59,
+        "20": 26,
+        "21": 30,
+        "22": 24,
+        "23": 34
+      },
+      "top_tags": [
+        {
+          "tag": "funny",
+          "count": 58
+        },
+        {
+          "tag": "comedy",
+          "count": 57
+        },
+        {
+          "tag": "meme",
+          "count": 40
+        },
+        {
+          "tag": "elmariana",
+          "count": 31
+        },
+        {
+          "tag": "mariana",
+          "count": 31
+        },
+        {
+          "tag": "el mariana",
+          "count": 30
+        },
+        {
+          "tag": "shorts",
+          "count": 28
+        },
+        {
+          "tag": "\uc724\uac00\ub188",
+          "count": 24
+        },
+        {
+          "tag": "\uc2a4\ud2b8\ub9ac\uba38",
+          "count": 24
+        },
+        {
+          "tag": "memes",
+          "count": 23
+        },
+        {
+          "tag": "\uce58\uc9c0\uc9c1",
+          "count": 23
+        },
+        {
+          "tag": "humor",
+          "count": 22
+        },
+        {
+          "tag": "\u044e\u043c\u043e\u0440",
+          "count": 21
+        },
+        {
+          "tag": "comedia",
+          "count": 20
+        },
+        {
+          "tag": "tiktok",
+          "count": 18
+        },
+        {
+          "tag": "comedian",
+          "count": 18
+        },
+        {
+          "tag": "rap",
+          "count": 18
+        },
+        {
+          "tag": "twitch",
+          "count": 18
+        },
+        {
+          "tag": "\ub784\ub85c",
+          "count": 17
+        },
+        {
+          "tag": "\ub784\ud29c\ube0c",
+          "count": 17
+        },
+        {
+          "tag": "\uae40\ucc2c\ud638",
+          "count": 17
+        },
+        {
+          "tag": "terracid",
+          "count": 17
+        },
+        {
+          "tag": "laink",
+          "count": 17
+        },
+        {
+          "tag": "wankil",
+          "count": 17
+        },
+        {
+          "tag": "ti",
+          "count": 16
+        },
+        {
+          "tag": "t.i.",
+          "count": 16
+        },
+        {
+          "tag": "t i",
+          "count": 16
+        },
+        {
+          "tag": "tip",
+          "count": 16
+        },
+        {
+          "tag": "ti harris",
+          "count": 16
+        },
+        {
+          "tag": "tip harris",
+          "count": 16
+        },
+        {
+          "tag": "expeditiously",
+          "count": 16
+        },
+        {
+          "tag": "t.i.p.",
+          "count": 16
+        },
+        {
+          "tag": "trap",
+          "count": 16
+        },
+        {
+          "tag": "atlanta",
+          "count": 16
+        },
+        {
+          "tag": "t.i",
+          "count": 16
+        },
+        {
+          "tag": "hiphop",
+          "count": 16
+        },
+        {
+          "tag": "clip",
+          "count": 16
+        },
+        {
+          "tag": "\uadfc\uac00\ub188",
+          "count": 16
+        },
+        {
+          "tag": "humour",
+          "count": 16
+        },
+        {
+          "tag": "eazyspeezy",
+          "count": 16
+        },
+        {
+          "tag": "short",
+          "count": 15
+        },
+        {
+          "tag": "ti 2026",
+          "count": 15
+        },
+        {
+          "tag": "react",
+          "count": 15
+        },
+        {
+          "tag": "talk show",
+          "count": 14
+        },
+        {
+          "tag": "reddit",
+          "count": 14
+        },
+        {
+          "tag": "\u043f\u0440\u0438\u043a\u043e\u043b\u044b",
+          "count": 14
+        },
+        {
+          "tag": "comedic",
+          "count": 13
+        },
+        {
+          "tag": "game",
+          "count": 13
+        },
+        {
+          "tag": "viral",
+          "count": 12
+        },
+        {
+          "tag": "2024",
+          "count": 12
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "shorts",
+          "count": 125
+        },
+        {
+          "token": "comedy",
+          "count": 58
+        },
+        {
+          "token": "humor",
+          "count": 50
+        },
+        {
+          "token": "funny",
+          "count": 41
+        },
+        {
+          "token": "trump",
+          "count": 25
+        },
+        {
+          "token": "viral",
+          "count": 21
+        },
+        {
+          "token": "humour",
+          "count": 19
+        },
+        {
+          "token": "memes",
+          "count": 18
+        },
+        {
+          "token": "que",
+          "count": 17
+        },
+        {
+          "token": "est",
+          "count": 16
+        },
+        {
+          "token": "elmariana",
+          "count": 15
+        },
+        {
+          "token": "pov",
+          "count": 12
+        },
+        {
+          "token": "comedia",
+          "count": 11
+        },
+        {
+          "token": "youtubeshorts",
+          "count": 11
+        },
+        {
+          "token": "agit",
+          "count": 11
+        },
+        {
+          "token": "pires",
+          "count": 11
+        },
+        {
+          "token": "fyp",
+          "count": 10
+        },
+        {
+          "token": "ytshorts",
+          "count": 10
+        },
+        {
+          "token": "para",
+          "count": 10
+        },
+        {
+          "token": "2026",
+          "count": 10
+        },
+        {
+          "token": "war",
+          "count": 10
+        },
+        {
+          "token": "basketball",
+          "count": 9
+        },
+        {
+          "token": "show",
+          "count": 9
+        },
+        {
+          "token": "aux",
+          "count": 9
+        },
+        {
+          "token": "old",
+          "count": 9
+        },
+        {
+          "token": "son",
+          "count": 9
+        },
+        {
+          "token": "lustig",
+          "count": 9
+        },
+        {
+          "token": "introducing",
+          "count": 8
+        },
+        {
+          "token": "vitalwear",
+          "count": 8
+        },
+        {
+          "token": "smartband",
+          "count": 8
+        },
+        {
+          "token": "anext",
+          "count": 8
+        },
+        {
+          "token": "generation",
+          "count": 8
+        },
+        {
+          "token": "wearable",
+          "count": 8
+        },
+        {
+          "token": "gadget",
+          "count": 8
+        },
+        {
+          "token": "con",
+          "count": 8
+        },
+        {
+          "token": "horizons",
+          "count": 8
+        },
+        {
+          "token": "trending",
+          "count": 8
+        },
+        {
+          "token": "kash",
+          "count": 8
+        },
+        {
+          "token": "patel",
+          "count": 8
+        },
+        {
+          "token": "pas",
+          "count": 8
+        },
+        {
+          "token": "epstein",
+          "count": 8
+        },
+        {
+          "token": "netflix",
+          "count": 8
+        },
+        {
+          "token": "standupcomedy",
+          "count": 8
+        },
+        {
+          "token": "top",
+          "count": 8
+        },
+        {
+          "token": "risas",
+          "count": 7
+        },
+        {
+          "token": "know",
+          "count": 7
+        },
+        {
+          "token": "streamer",
+          "count": 7
+        },
+        {
+          "token": "hockey",
+          "count": 7
+        },
+        {
+          "token": "became",
+          "count": 7
+        },
+        {
+          "token": "can",
+          "count": 7
+        }
+      ],
+      "category_name": "Comedy"
+    },
+    "24": {
+      "video_count": 28999,
+      "views": {
+        "p25": 27572.5,
+        "p50": 161395.0,
+        "p75": 640930.0,
+        "p90": 2057837.400000001
+      },
+      "likes": {
+        "p25": 638.0,
+        "p50": 4044.0,
+        "p75": 20150.5,
+        "p90": 84270.40000000005
+      },
+      "comments": {
+        "p25": 18.0,
+        "p50": 126.0,
+        "p75": 609.0,
+        "p90": 1821.2000000000007
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.01569347657907286,
+        "p50": 0.02713707947056384,
+        "p75": 0.04823717695929866,
+        "p90": 0.0895985941264769
+      },
+      "comment_rate": {
+        "p25": 0.00030299949161051323,
+        "p50": 0.0008013051266249287,
+        "p75": 0.0018313186765737352,
+        "p90": 0.0038105225374207388
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 39.0,
+        "p50": 54.0,
+        "p75": 76.0,
+        "p90": 92.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 9.0,
+        "p75": 12.0,
+        "p90": 15.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.07396806786440911,
+        "has_exclamation": 0.12155591572123177,
+        "has_digit": 0.3750129314803959,
+        "has_emoji": 0.209317562674575,
+        "has_pipe_or_bracket": 0.41277285423635296,
+        "avg_allcaps_words": 1.5717093692885962
+      },
+      "publish_to_trend_hours": {
+        "p25": 640.0,
+        "p50": 2622.9769444444446,
+        "p75": 5938.478611111111,
+        "p90": 16252.845277777778
+      },
+      "publish_hour_utc_distribution": {
+        "0": 658,
+        "1": 476,
+        "2": 388,
+        "3": 588,
+        "4": 340,
+        "5": 538,
+        "6": 521,
+        "7": 625,
+        "8": 959,
+        "9": 1245,
+        "10": 1248,
+        "11": 1878,
+        "12": 1505,
+        "13": 1736,
+        "14": 2240,
+        "15": 2061,
+        "16": 2499,
+        "17": 2043,
+        "18": 1817,
+        "19": 1242,
+        "20": 1346,
+        "21": 1043,
+        "22": 1013,
+        "23": 990
+      },
+      "top_tags": [
+        {
+          "tag": "trailer",
+          "count": 2462
+        },
+        {
+          "tag": "movie",
+          "count": 2211
+        },
+        {
+          "tag": "kinocheck",
+          "count": 1851
+        },
+        {
+          "tag": "live",
+          "count": 1779
+        },
+        {
+          "tag": "netflix",
+          "count": 1734
+        },
+        {
+          "tag": "kpop",
+          "count": 1323
+        },
+        {
+          "tag": "film",
+          "count": 1182
+        },
+        {
+          "tag": "k-pop",
+          "count": 1092
+        },
+        {
+          "tag": "german",
+          "count": 1074
+        },
+        {
+          "tag": "cinema",
+          "count": 1052
+        },
+        {
+          "tag": "deutsch",
+          "count": 1025
+        },
+        {
+          "tag": "idol",
+          "count": 993
+        },
+        {
+          "tag": "2025",
+          "count": 982
+        },
+        {
+          "tag": "prime video",
+          "count": 972
+        },
+        {
+          "tag": "jovem nerd",
+          "count": 957
+        },
+        {
+          "tag": "drama",
+          "count": 911
+        },
+        {
+          "tag": "mubi",
+          "count": 885
+        },
+        {
+          "tag": "2026",
+          "count": 867
+        },
+        {
+          "tag": "trailer deutsch",
+          "count": 831
+        },
+        {
+          "tag": "trailer german",
+          "count": 831
+        },
+        {
+          "tag": "comedy",
+          "count": 815
+        },
+        {
+          "tag": "shorts",
+          "count": 809
+        },
+        {
+          "tag": "streaming",
+          "count": 711
+        },
+        {
+          "tag": "reaction",
+          "count": 703
+        },
+        {
+          "tag": "amazon prime",
+          "count": 691
+        },
+        {
+          "tag": "japan",
+          "count": 635
+        },
+        {
+          "tag": "original",
+          "count": 630
+        },
+        {
+          "tag": "1thek",
+          "count": 601
+        },
+        {
+          "tag": "\uc544\uc774\ub3cc",
+          "count": 601
+        },
+        {
+          "tag": "1thek original",
+          "count": 600
+        },
+        {
+          "tag": "\uc6d0\ub354\ucf00\uc774",
+          "count": 599
+        },
+        {
+          "tag": "\uc6d0\ub354\ucf00\uc774 \uc624\ub9ac\uc9c0\ub110",
+          "count": 598
+        },
+        {
+          "tag": "\ub77c\uc774\ube0c",
+          "count": 597
+        },
+        {
+          "tag": "\uc74c\uc545",
+          "count": 597
+        },
+        {
+          "tag": "\uba5c\ub860",
+          "count": 596
+        },
+        {
+          "tag": "dance",
+          "count": 585
+        },
+        {
+          "tag": "entertainment",
+          "count": 560
+        },
+        {
+          "tag": "top100",
+          "count": 553
+        },
+        {
+          "tag": "superhero",
+          "count": 537
+        },
+        {
+          "tag": "series",
+          "count": 514
+        },
+        {
+          "tag": "kuma",
+          "count": 500
+        },
+        {
+          "tag": "kuma doubl\u00e9 en fran\u00e7ais 29.8",
+          "count": 500
+        },
+        {
+          "tag": "des s\u00e9ries turques kuma",
+          "count": 500
+        },
+        {
+          "tag": "dizidrama kuma",
+          "count": 500
+        },
+        {
+          "tag": "novelas tv en fr kuma",
+          "count": 500
+        },
+        {
+          "tag": "s\u00e9rie dramatique turque kuma",
+          "count": 500
+        },
+        {
+          "tag": "kuma en fran\u00e7ais",
+          "count": 500
+        },
+        {
+          "tag": "s\u00e9rie turque kuma",
+          "count": 500
+        },
+        {
+          "tag": "s\u00e9ries turques kuma",
+          "count": 500
+        },
+        {
+          "tag": "kuma \u00e9pisodes",
+          "count": 500
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "trailer",
+          "count": 3414
+        },
+        {
+          "token": "netflix",
+          "count": 2441
+        },
+        {
+          "token": "2026",
+          "count": 1639
+        },
+        {
+          "token": "enhypen",
+          "count": 1572
+        },
+        {
+          "token": "mubi",
+          "count": 1302
+        },
+        {
+          "token": "shorts",
+          "count": 1285
+        },
+        {
+          "token": "now",
+          "count": 1272
+        },
+        {
+          "token": "2025",
+          "count": 1268
+        },
+        {
+          "token": "season",
+          "count": 1117
+        },
+        {
+          "token": "theaters",
+          "count": 1112
+        },
+        {
+          "token": "only",
+          "count": 879
+        },
+        {
+          "token": "movie",
+          "count": 877
+        },
+        {
+          "token": "teaser",
+          "count": 868
+        },
+        {
+          "token": "german",
+          "count": 849
+        },
+        {
+          "token": "deutsch",
+          "count": 823
+        },
+        {
+          "token": "prime",
+          "count": 739
+        },
+        {
+          "token": "episode",
+          "count": 703
+        },
+        {
+          "token": "get",
+          "count": 621
+        },
+        {
+          "token": "one",
+          "count": 551
+        },
+        {
+          "token": "tickets",
+          "count": 533
+        },
+        {
+          "token": "things",
+          "count": 525
+        },
+        {
+          "token": "ais",
+          "count": 498
+        },
+        {
+          "token": "que",
+          "count": 493
+        },
+        {
+          "token": "akb48",
+          "count": 484
+        },
+        {
+          "token": "clip",
+          "count": 470
+        },
+        {
+          "token": "man",
+          "count": 458
+        },
+        {
+          "token": "love",
+          "count": 457
+        },
+        {
+          "token": "sharma",
+          "count": 442
+        },
+        {
+          "token": "nmixx",
+          "count": 434
+        },
+        {
+          "token": "deeksha",
+          "count": 430
+        },
+        {
+          "token": "oficial",
+          "count": 423
+        },
+        {
+          "token": "die",
+          "count": 418
+        },
+        {
+          "token": "cutiestreet",
+          "count": 381
+        },
+        {
+          "token": "marvel",
+          "count": 373
+        },
+        {
+          "token": "sin",
+          "count": 359
+        },
+        {
+          "token": "review",
+          "count": 340
+        },
+        {
+          "token": "last",
+          "count": 338
+        },
+        {
+          "token": "vanish",
+          "count": 334
+        },
+        {
+          "token": "avengers",
+          "count": 328
+        },
+        {
+          "token": "doomsday",
+          "count": 318
+        },
+        {
+          "token": "final",
+          "count": 316
+        },
+        {
+          "token": "walktheline",
+          "count": 315
+        },
+        {
+          "token": "der",
+          "count": 309
+        },
+        {
+          "token": "playing",
+          "count": 306
+        },
+        {
+          "token": "comedy",
+          "count": 300
+        },
+        {
+          "token": "stranger",
+          "count": 296
+        },
+        {
+          "token": "voltaction",
+          "count": 289
+        },
+        {
+          "token": "day",
+          "count": 278
+        },
+        {
+          "token": "streaming",
+          "count": 273
+        },
+        {
+          "token": "fran",
+          "count": 273
+        }
+      ],
+      "category_name": "Entertainment"
+    },
+    "25": {
+      "video_count": 1393,
+      "views": {
+        "p25": 82854.0,
+        "p50": 203865.0,
+        "p75": 504667.0,
+        "p90": 1010486.2
+      },
+      "likes": {
+        "p25": 2127.0,
+        "p50": 5770.0,
+        "p75": 15947.0,
+        "p90": 34600.599999999984
+      },
+      "comments": {
+        "p25": 158.0,
+        "p50": 443.0,
+        "p75": 1224.0,
+        "p90": 2657.7999999999993
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.016006711071759164,
+        "p50": 0.030936704540606645,
+        "p75": 0.055661105892326576,
+        "p90": 0.0870738288795098
+      },
+      "comment_rate": {
+        "p25": 0.0008377280814431263,
+        "p50": 0.002472725356195429,
+        "p75": 0.005753728914163173,
+        "p90": 0.009328422985862964
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 48.0,
+        "p50": 67.0,
+        "p75": 86.0,
+        "p90": 97.0
+      },
+      "title_word_count": {
+        "p25": 7.0,
+        "p50": 10.0,
+        "p75": 14.0,
+        "p90": 16.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.11055276381909548,
+        "has_exclamation": 0.15362526920315864,
+        "has_digit": 0.24192390524048815,
+        "has_emoji": 0.10839913854989232,
+        "has_pipe_or_bracket": 0.22972002871500358,
+        "avg_allcaps_words": 1.1557788944723617
+      },
+      "publish_to_trend_hours": {
+        "p25": 21.14,
+        "p50": 50.985277777777775,
+        "p75": 113.98722222222223,
+        "p90": 194.43466666666654
+      },
+      "publish_hour_utc_distribution": {
+        "0": 38,
+        "1": 53,
+        "2": 61,
+        "3": 47,
+        "4": 47,
+        "5": 62,
+        "6": 39,
+        "7": 36,
+        "8": 65,
+        "9": 44,
+        "10": 55,
+        "11": 67,
+        "12": 54,
+        "13": 59,
+        "14": 79,
+        "15": 69,
+        "16": 80,
+        "17": 76,
+        "18": 79,
+        "19": 77,
+        "20": 42,
+        "21": 65,
+        "22": 51,
+        "23": 48
+      },
+      "top_tags": [
+        {
+          "tag": "news",
+          "count": 270
+        },
+        {
+          "tag": "breaking news",
+          "count": 113
+        },
+        {
+          "tag": "politics",
+          "count": 111
+        },
+        {
+          "tag": "donald trump",
+          "count": 93
+        },
+        {
+          "tag": "trump",
+          "count": 79
+        },
+        {
+          "tag": "\u043d\u043e\u0432\u043e\u0441\u0442\u0438",
+          "count": 70
+        },
+        {
+          "tag": "noticias",
+          "count": 55
+        },
+        {
+          "tag": "latest news",
+          "count": 52
+        },
+        {
+          "tag": "tyrone magnus",
+          "count": 50
+        },
+        {
+          "tag": "world news",
+          "count": 45
+        },
+        {
+          "tag": "shorts",
+          "count": 42
+        },
+        {
+          "tag": "live news",
+          "count": 39
+        },
+        {
+          "tag": "el mencho",
+          "count": 39
+        },
+        {
+          "tag": "commentary",
+          "count": 38
+        },
+        {
+          "tag": "\u043d\u043e\u0432\u043e\u0441\u0442\u0438 \u0441\u0435\u0433\u043e\u0434\u043d\u044f",
+          "count": 37
+        },
+        {
+          "tag": "\u30cb\u30e5\u30fc\u30b9",
+          "count": 36
+        },
+        {
+          "tag": "cjng",
+          "count": 35
+        },
+        {
+          "tag": "\u0440\u043e\u0441\u0441\u0438\u044f",
+          "count": 35
+        },
+        {
+          "tag": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430",
+          "count": 34
+        },
+        {
+          "tag": "\u0443\u043a\u0440\u0430\u0438\u043d\u0430",
+          "count": 34
+        },
+        {
+          "tag": "us news",
+          "count": 32
+        },
+        {
+          "tag": "news today",
+          "count": 30
+        },
+        {
+          "tag": "usa",
+          "count": 30
+        },
+        {
+          "tag": "political news",
+          "count": 30
+        },
+        {
+          "tag": "ukraine",
+          "count": 29
+        },
+        {
+          "tag": "\u043f\u0443\u0442\u0438\u043d",
+          "count": 29
+        },
+        {
+          "tag": "reactions",
+          "count": 29
+        },
+        {
+          "tag": "\ub274\uc2a4",
+          "count": 26
+        },
+        {
+          "tag": "democrats",
+          "count": 23
+        },
+        {
+          "tag": "economy",
+          "count": 23
+        },
+        {
+          "tag": "actualit\u00e9",
+          "count": 23
+        },
+        {
+          "tag": "\u653f\u6cbb",
+          "count": 22
+        },
+        {
+          "tag": "today news",
+          "count": 22
+        },
+        {
+          "tag": "jeffrey epstein",
+          "count": 22
+        },
+        {
+          "tag": "republicans",
+          "count": 22
+        },
+        {
+          "tag": "\u0437\u0435\u043b\u0435\u043d\u0441\u043a\u0438\u0439",
+          "count": 22
+        },
+        {
+          "tag": "\u0432\u043e\u0439\u043d\u0430 \u0432 \u0443\u043a\u0440\u0430\u0438\u043d\u0435",
+          "count": 22
+        },
+        {
+          "tag": "state of the union",
+          "count": 22
+        },
+        {
+          "tag": "\u0432\u043e\u0439\u043d\u0430",
+          "count": 21
+        },
+        {
+          "tag": "putin",
+          "count": 21
+        },
+        {
+          "tag": "russia",
+          "count": 20
+        },
+        {
+          "tag": "united states",
+          "count": 20
+        },
+        {
+          "tag": "\uc774\uc7ac\uba85",
+          "count": 20
+        },
+        {
+          "tag": "tamil news",
+          "count": 19
+        },
+        {
+          "tag": "epstein files",
+          "count": 19
+        },
+        {
+          "tag": "youtube",
+          "count": 19
+        },
+        {
+          "tag": "fox news",
+          "count": 19
+        },
+        {
+          "tag": "mexico",
+          "count": 19
+        },
+        {
+          "tag": "pol\u00edtica",
+          "count": 19
+        },
+        {
+          "tag": "nachrichten",
+          "count": 19
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "trump",
+          "count": 155
+        },
+        {
+          "token": "mencho",
+          "count": 101
+        },
+        {
+          "token": "2026",
+          "count": 83
+        },
+        {
+          "token": "shorts",
+          "count": 57
+        },
+        {
+          "token": "news",
+          "count": 55
+        },
+        {
+          "token": "epstein",
+          "count": 53
+        },
+        {
+          "token": "union",
+          "count": 39
+        },
+        {
+          "token": "state",
+          "count": 37
+        },
+        {
+          "token": "del",
+          "count": 34
+        },
+        {
+          "token": "que",
+          "count": 32
+        },
+        {
+          "token": "por",
+          "count": 31
+        },
+        {
+          "token": "les",
+          "count": 28
+        },
+        {
+          "token": "reaction",
+          "count": 26
+        },
+        {
+          "token": "iran",
+          "count": 25
+        },
+        {
+          "token": "after",
+          "count": 24
+        },
+        {
+          "token": "cjng",
+          "count": 24
+        },
+        {
+          "token": "address",
+          "count": 22
+        },
+        {
+          "token": "der",
+          "count": 22
+        },
+        {
+          "token": "tras",
+          "count": 21
+        },
+        {
+          "token": "mexico",
+          "count": 21
+        },
+        {
+          "token": "sur",
+          "count": 21
+        },
+        {
+          "token": "ilhan",
+          "count": 19
+        },
+        {
+          "token": "xico",
+          "count": 19
+        },
+        {
+          "token": "jalisco",
+          "count": 19
+        },
+        {
+          "token": "omar",
+          "count": 18
+        },
+        {
+          "token": "speech",
+          "count": 18
+        },
+        {
+          "token": "ukraine",
+          "count": 17
+        },
+        {
+          "token": "t20",
+          "count": 17
+        },
+        {
+          "token": "world",
+          "count": 16
+        },
+        {
+          "token": "est",
+          "count": 16
+        },
+        {
+          "token": "fue",
+          "count": 15
+        },
+        {
+          "token": "cartel",
+          "count": 15
+        },
+        {
+          "token": "killed",
+          "count": 15
+        },
+        {
+          "token": "andrew",
+          "count": 15
+        },
+        {
+          "token": "muerte",
+          "count": 15
+        },
+        {
+          "token": "des",
+          "count": 15
+        },
+        {
+          "token": "breaking",
+          "count": 14
+        },
+        {
+          "token": "punch",
+          "count": 14
+        },
+        {
+          "token": "canada",
+          "count": 14
+        },
+        {
+          "token": "india",
+          "count": 14
+        },
+        {
+          "token": "watch",
+          "count": 14
+        },
+        {
+          "token": "para",
+          "count": 14
+        },
+        {
+          "token": "ice",
+          "count": 14
+        },
+        {
+          "token": "files",
+          "count": 13
+        },
+        {
+          "token": "viral",
+          "count": 13
+        },
+        {
+          "token": "operativo",
+          "count": 13
+        },
+        {
+          "token": "los",
+          "count": 13
+        },
+        {
+          "token": "war",
+          "count": 13
+        },
+        {
+          "token": "lula",
+          "count": 13
+        },
+        {
+          "token": "pour",
+          "count": 13
+        }
+      ],
+      "category_name": "News & Politics"
+    },
+    "26": {
+      "video_count": 862,
+      "views": {
+        "p25": 71578.5,
+        "p50": 208865.5,
+        "p75": 497388.5,
+        "p90": 2568448.999999998
+      },
+      "likes": {
+        "p25": 3623.0,
+        "p50": 8823.5,
+        "p75": 18009.75,
+        "p90": 71195.3
+      },
+      "comments": {
+        "p25": 116.25,
+        "p50": 204.0,
+        "p75": 431.0,
+        "p90": 954.0
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.03136187448624368,
+        "p50": 0.04537308377960819,
+        "p75": 0.06056103411761045,
+        "p90": 0.07154076206663071
+      },
+      "comment_rate": {
+        "p25": 0.0003689618020646053,
+        "p50": 0.0008973641750478175,
+        "p75": 0.003836531676490895,
+        "p90": 0.006556136416960393
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 39.0,
+        "p50": 51.0,
+        "p75": 66.0,
+        "p90": 83.0
+      },
+      "title_word_count": {
+        "p25": 7.0,
+        "p50": 9.0,
+        "p75": 11.0,
+        "p90": 13.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.1740139211136891,
+        "has_exclamation": 0.25986078886310904,
+        "has_digit": 0.2308584686774942,
+        "has_emoji": 0.16357308584686775,
+        "has_pipe_or_bracket": 0.1751740139211137,
+        "avg_allcaps_words": 3.0382830626450117
+      },
+      "publish_to_trend_hours": {
+        "p25": 103.74361111111111,
+        "p50": 511.8288888888889,
+        "p75": 3705.554166666667,
+        "p90": 7400.840222222222
+      },
+      "publish_hour_utc_distribution": {
+        "0": 23,
+        "1": 1,
+        "2": 5,
+        "3": 12,
+        "4": 2,
+        "5": 16,
+        "6": 18,
+        "7": 9,
+        "8": 16,
+        "9": 36,
+        "10": 34,
+        "11": 46,
+        "12": 37,
+        "13": 31,
+        "14": 76,
+        "15": 118,
+        "16": 103,
+        "17": 87,
+        "18": 85,
+        "19": 49,
+        "20": 25,
+        "21": 14,
+        "22": 12,
+        "23": 7
+      },
+      "top_tags": [
+        {
+          "tag": "brawl stars",
+          "count": 106
+        },
+        {
+          "tag": "periado",
+          "count": 106
+        },
+        {
+          "tag": "periado brawl stars",
+          "count": 106
+        },
+        {
+          "tag": "blarod",
+          "count": 57
+        },
+        {
+          "tag": "croshoot",
+          "count": 57
+        },
+        {
+          "tag": "youyou",
+          "count": 57
+        },
+        {
+          "tag": "periado actus",
+          "count": 57
+        },
+        {
+          "tag": "brawl talk periado",
+          "count": 57
+        },
+        {
+          "tag": "clash royale",
+          "count": 49
+        },
+        {
+          "tag": "ouah le ouff",
+          "count": 49
+        },
+        {
+          "tag": "periado clash royale",
+          "count": 49
+        },
+        {
+          "tag": "mise a jour clash royale",
+          "count": 49
+        },
+        {
+          "tag": "shorts",
+          "count": 10
+        },
+        {
+          "tag": "renovation",
+          "count": 10
+        },
+        {
+          "tag": "vlog",
+          "count": 10
+        },
+        {
+          "tag": "restoration",
+          "count": 9
+        },
+        {
+          "tag": "haul",
+          "count": 9
+        },
+        {
+          "tag": "home decor",
+          "count": 8
+        },
+        {
+          "tag": "diy",
+          "count": 8
+        },
+        {
+          "tag": "woodworking",
+          "count": 8
+        },
+        {
+          "tag": "android",
+          "count": 8
+        },
+        {
+          "tag": "home organization",
+          "count": 7
+        },
+        {
+          "tag": "build rescue lab",
+          "count": 7
+        },
+        {
+          "tag": "diy builds",
+          "count": 7
+        },
+        {
+          "tag": "construction timelapse",
+          "count": 7
+        },
+        {
+          "tag": "satisfying builds",
+          "count": 7
+        },
+        {
+          "tag": "before and after",
+          "count": 7
+        },
+        {
+          "tag": "transformation",
+          "count": 7
+        },
+        {
+          "tag": "extreme cleaning",
+          "count": 7
+        },
+        {
+          "tag": "cleanup",
+          "count": 7
+        },
+        {
+          "tag": "junk removal",
+          "count": 7
+        },
+        {
+          "tag": "hoarder cleanup",
+          "count": 7
+        },
+        {
+          "tag": "attic cleanup",
+          "count": 7
+        },
+        {
+          "tag": "basement cleanup",
+          "count": 7
+        },
+        {
+          "tag": "yard cleanup",
+          "count": 7
+        },
+        {
+          "tag": "garden restoration",
+          "count": 7
+        },
+        {
+          "tag": "backyard makeover",
+          "count": 7
+        },
+        {
+          "tag": "cabin build",
+          "count": 7
+        },
+        {
+          "tag": "tiny home",
+          "count": 7
+        },
+        {
+          "tag": "off grid cabin",
+          "count": 7
+        },
+        {
+          "tag": "truck restoration",
+          "count": 7
+        },
+        {
+          "tag": "epoxy resin floor",
+          "count": 7
+        },
+        {
+          "tag": "fireplace install",
+          "count": 7
+        },
+        {
+          "tag": "window install",
+          "count": 7
+        },
+        {
+          "tag": "asmr build",
+          "count": 7
+        },
+        {
+          "tag": "pressure washing",
+          "count": 7
+        },
+        {
+          "tag": "build process",
+          "count": 7
+        },
+        {
+          "tag": "home renovation",
+          "count": 7
+        },
+        {
+          "tag": "funny",
+          "count": 6
+        },
+        {
+          "tag": "nuclear bunker",
+          "count": 6
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "brawl",
+          "count": 225
+        },
+        {
+          "token": "stars",
+          "count": 205
+        },
+        {
+          "token": "sur",
+          "count": 127
+        },
+        {
+          "token": "les",
+          "count": 85
+        },
+        {
+          "token": "est",
+          "count": 73
+        },
+        {
+          "token": "nouveau",
+          "count": 60
+        },
+        {
+          "token": "des",
+          "count": 51
+        },
+        {
+          "token": "plus",
+          "count": 45
+        },
+        {
+          "token": "brawler",
+          "count": 39
+        },
+        {
+          "token": "skins",
+          "count": 38
+        },
+        {
+          "token": "nouveaux",
+          "count": 38
+        },
+        {
+          "token": "compenses",
+          "count": 35
+        },
+        {
+          "token": "que",
+          "count": 34
+        },
+        {
+          "token": "nouvelle",
+          "count": 34
+        },
+        {
+          "token": "oui",
+          "count": 32
+        },
+        {
+          "token": "qui",
+          "count": 29
+        },
+        {
+          "token": "voici",
+          "count": 29
+        },
+        {
+          "token": "jou",
+          "count": 29
+        },
+        {
+          "token": "clash",
+          "count": 27
+        },
+        {
+          "token": "royale",
+          "count": 27
+        },
+        {
+          "token": "tous",
+          "count": 27
+        },
+        {
+          "token": "avec",
+          "count": 26
+        },
+        {
+          "token": "shorts",
+          "count": 25
+        },
+        {
+          "token": "hypercharge",
+          "count": 25
+        },
+        {
+          "token": "brawlers",
+          "count": 24
+        },
+        {
+          "token": "ces",
+          "count": 24
+        },
+        {
+          "token": "brawltalk",
+          "count": 23
+        },
+        {
+          "token": "avant",
+          "count": 22
+        },
+        {
+          "token": "changement",
+          "count": 21
+        },
+        {
+          "token": "comment",
+          "count": 20
+        },
+        {
+          "token": "cette",
+          "count": 20
+        },
+        {
+          "token": "diy",
+          "count": 19
+        },
+        {
+          "token": "une",
+          "count": 19
+        },
+        {
+          "token": "evenement",
+          "count": 18
+        },
+        {
+          "token": "compte",
+          "count": 18
+        },
+        {
+          "token": "gratuites",
+          "count": 18
+        },
+        {
+          "token": "troph",
+          "count": 17
+        },
+        {
+          "token": "pour",
+          "count": 17
+        },
+        {
+          "token": "100",
+          "count": 17
+        },
+        {
+          "token": "jour",
+          "count": 17
+        },
+        {
+          "token": "gratuit",
+          "count": 16
+        },
+        {
+          "token": "avoir",
+          "count": 16
+        },
+        {
+          "token": "bro",
+          "count": 15
+        },
+        {
+          "token": "chefkoudy",
+          "count": 15
+        },
+        {
+          "token": "top",
+          "count": 15
+        },
+        {
+          "token": "vont",
+          "count": 15
+        },
+        {
+          "token": "sont",
+          "count": 15
+        },
+        {
+          "token": "skin",
+          "count": 15
+        },
+        {
+          "token": "premi",
+          "count": 15
+        },
+        {
+          "token": "drop",
+          "count": 15
+        }
+      ],
+      "category_name": "Howto & Style"
+    },
+    "27": {
+      "video_count": 439,
+      "views": {
+        "p25": 42194.5,
+        "p50": 438812.0,
+        "p75": 1814366.5,
+        "p90": 6006556.799999997
+      },
+      "likes": {
+        "p25": 1263.5,
+        "p50": 12042.0,
+        "p75": 57779.0,
+        "p90": 237471.8
+      },
+      "comments": {
+        "p25": 46.5,
+        "p50": 332.0,
+        "p75": 991.0,
+        "p90": 3613.2
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.027685398661464255,
+        "p50": 0.04714311960316002,
+        "p75": 0.0730892560701972,
+        "p90": 0.08980727596346257
+      },
+      "comment_rate": {
+        "p25": 0.0002613945605468372,
+        "p50": 0.0011162850035083243,
+        "p75": 0.002664183175462245,
+        "p90": 0.0041302221774145555
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 36.0,
+        "p50": 58.0,
+        "p75": 81.0,
+        "p90": 93.19999999999999
+      },
+      "title_word_count": {
+        "p25": 7.0,
+        "p50": 10.0,
+        "p75": 13.0,
+        "p90": 17.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.16400911161731208,
+        "has_exclamation": 0.1366742596810934,
+        "has_digit": 0.1662870159453303,
+        "has_emoji": 0.44419134396355353,
+        "has_pipe_or_bracket": 0.13211845102505695,
+        "avg_allcaps_words": 0.7038724373576309
+      },
+      "publish_to_trend_hours": {
+        "p25": 57.16736111111111,
+        "p50": 150.38444444444445,
+        "p75": 8372.995277777778,
+        "p90": 13819.482222222221
+      },
+      "publish_hour_utc_distribution": {
+        "0": 5,
+        "1": 9,
+        "2": 9,
+        "3": 3,
+        "4": 4,
+        "5": 3,
+        "6": 4,
+        "7": 11,
+        "8": 14,
+        "9": 14,
+        "10": 12,
+        "11": 13,
+        "12": 14,
+        "13": 19,
+        "14": 15,
+        "15": 36,
+        "16": 30,
+        "17": 18,
+        "18": 15,
+        "19": 14,
+        "20": 21,
+        "21": 76,
+        "22": 55,
+        "23": 25
+      },
+      "top_tags": [
+        {
+          "tag": "shorts",
+          "count": 12
+        },
+        {
+          "tag": "motivation",
+          "count": 6
+        },
+        {
+          "tag": "inspiration",
+          "count": 6
+        },
+        {
+          "tag": "geschichte",
+          "count": 5
+        },
+        {
+          "tag": "technology",
+          "count": 5
+        },
+        {
+          "tag": "airbus",
+          "count": 5
+        },
+        {
+          "tag": "boeing",
+          "count": 5
+        },
+        {
+          "tag": "funny",
+          "count": 4
+        },
+        {
+          "tag": "lucu",
+          "count": 4
+        },
+        {
+          "tag": "funny video compilation",
+          "count": 4
+        },
+        {
+          "tag": "kepleset core",
+          "count": 4
+        },
+        {
+          "tag": "kesetrum",
+          "count": 4
+        },
+        {
+          "tag": "funny video",
+          "count": 4
+        },
+        {
+          "tag": "video lucu",
+          "count": 4
+        },
+        {
+          "tag": "intip",
+          "count": 4
+        },
+        {
+          "tag": "spy",
+          "count": 4
+        },
+        {
+          "tag": "spying",
+          "count": 4
+        },
+        {
+          "tag": "neighbor",
+          "count": 4
+        },
+        {
+          "tag": "karma",
+          "count": 4
+        },
+        {
+          "tag": "instant regret",
+          "count": 4
+        },
+        {
+          "tag": "instant karma",
+          "count": 4
+        },
+        {
+          "tag": "ngakak",
+          "count": 4
+        },
+        {
+          "tag": "try not laugh",
+          "count": 4
+        },
+        {
+          "tag": "black man",
+          "count": 4
+        },
+        {
+          "tag": "shower",
+          "count": 4
+        },
+        {
+          "tag": "hidden cam",
+          "count": 4
+        },
+        {
+          "tag": "cctv",
+          "count": 4
+        },
+        {
+          "tag": "caught on cctv",
+          "count": 4
+        },
+        {
+          "tag": "spy cam",
+          "count": 4
+        },
+        {
+          "tag": "america",
+          "count": 4
+        },
+        {
+          "tag": "united states",
+          "count": 4
+        },
+        {
+          "tag": "china",
+          "count": 4
+        },
+        {
+          "tag": "german",
+          "count": 4
+        },
+        {
+          "tag": "deutsch",
+          "count": 4
+        },
+        {
+          "tag": "wissen",
+          "count": 4
+        },
+        {
+          "tag": "tiktok",
+          "count": 4
+        },
+        {
+          "tag": "tiere",
+          "count": 4
+        },
+        {
+          "tag": "interessant",
+          "count": 4
+        },
+        {
+          "tag": "graham stephan",
+          "count": 4
+        },
+        {
+          "tag": "personal finance",
+          "count": 4
+        },
+        {
+          "tag": "how to invest in real estate",
+          "count": 4
+        },
+        {
+          "tag": "real estate investing",
+          "count": 4
+        },
+        {
+          "tag": "tapalpa jalisco",
+          "count": 4
+        },
+        {
+          "tag": "chris boden",
+          "count": 4
+        },
+        {
+          "tag": "engineering",
+          "count": 4
+        },
+        {
+          "tag": "comedy",
+          "count": 4
+        },
+        {
+          "tag": "adult",
+          "count": 4
+        },
+        {
+          "tag": "science",
+          "count": 4
+        },
+        {
+          "tag": "highvoltage",
+          "count": 4
+        },
+        {
+          "tag": "physics",
+          "count": 4
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "que",
+          "count": 53
+        },
+        {
+          "token": "essa",
+          "count": 36
+        },
+        {
+          "token": "como",
+          "count": 34
+        },
+        {
+          "token": "vitorfernandes",
+          "count": 32
+        },
+        {
+          "token": "nunca",
+          "count": 30
+        },
+        {
+          "token": "voc",
+          "count": 29
+        },
+        {
+          "token": "vitor",
+          "count": 26
+        },
+        {
+          "token": "fernandes",
+          "count": 26
+        },
+        {
+          "token": "pra",
+          "count": 23
+        },
+        {
+          "token": "shorts",
+          "count": 22
+        },
+        {
+          "token": "meu",
+          "count": 22
+        },
+        {
+          "token": "dvd",
+          "count": 21
+        },
+        {
+          "token": "com",
+          "count": 16
+        },
+        {
+          "token": "mais",
+          "count": 15
+        },
+        {
+          "token": "semana",
+          "count": 13
+        },
+        {
+          "token": "mas",
+          "count": 13
+        },
+        {
+          "token": "can",
+          "count": 12
+        },
+        {
+          "token": "uma",
+          "count": 12
+        },
+        {
+          "token": "por",
+          "count": 11
+        },
+        {
+          "token": "cora",
+          "count": 11
+        },
+        {
+          "token": "amor",
+          "count": 10
+        },
+        {
+          "token": "make",
+          "count": 9
+        },
+        {
+          "token": "pro",
+          "count": 9
+        },
+        {
+          "token": "mim",
+          "count": 9
+        },
+        {
+          "token": "cuida",
+          "count": 9
+        },
+        {
+          "token": "karma",
+          "count": 8
+        },
+        {
+          "token": "para",
+          "count": 8
+        },
+        {
+          "token": "vai",
+          "count": 8
+        },
+        {
+          "token": "quem",
+          "count": 8
+        },
+        {
+          "token": "get",
+          "count": 7
+        },
+        {
+          "token": "angry",
+          "count": 7
+        },
+        {
+          "token": "going",
+          "count": 7
+        },
+        {
+          "token": "camera",
+          "count": 7
+        },
+        {
+          "token": "est",
+          "count": 7
+        },
+        {
+          "token": "come",
+          "count": 7
+        },
+        {
+          "token": "mencho",
+          "count": 7
+        },
+        {
+          "token": "gente",
+          "count": 7
+        },
+        {
+          "token": "dia",
+          "count": 7
+        },
+        {
+          "token": "don",
+          "count": 6
+        },
+        {
+          "token": "cartoons",
+          "count": 6
+        },
+        {
+          "token": "anymore",
+          "count": 6
+        },
+        {
+          "token": "ollystv",
+          "count": 6
+        },
+        {
+          "token": "tem",
+          "count": 6
+        },
+        {
+          "token": "fake",
+          "count": 6
+        },
+        {
+          "token": "tudo",
+          "count": 6
+        },
+        {
+          "token": "comedy",
+          "count": 6
+        },
+        {
+          "token": "play",
+          "count": 6
+        },
+        {
+          "token": "ela",
+          "count": 6
+        },
+        {
+          "token": "final",
+          "count": 6
+        },
+        {
+          "token": "saudade",
+          "count": 6
+        }
+      ],
+      "category_name": "Education"
+    },
+    "28": {
+      "video_count": 790,
+      "views": {
+        "p25": 104403.25,
+        "p50": 252893.5,
+        "p75": 1483580.5,
+        "p90": 4017482.2000000016
+      },
+      "likes": {
+        "p25": 3439.5,
+        "p50": 9659.0,
+        "p75": 44030.25,
+        "p90": 111324.70000000001
+      },
+      "comments": {
+        "p25": 202.0,
+        "p50": 497.5,
+        "p75": 1259.0,
+        "p90": 2326.7000000000003
+      },
+      "dislikes": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "like_rate": {
+        "p25": 0.02531498749840156,
+        "p50": 0.04099966332360304,
+        "p75": 0.059040688580130465,
+        "p90": 0.08254908222160219
+      },
+      "comment_rate": {
+        "p25": 0.0004256016763415957,
+        "p50": 0.0018703598816594675,
+        "p75": 0.004435675562160147,
+        "p90": 0.008344206262691006
+      },
+      "dislike_rate": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0
+      },
+      "title_char_len": {
+        "p25": 36.0,
+        "p50": 49.0,
+        "p75": 65.75,
+        "p90": 86.0
+      },
+      "title_word_count": {
+        "p25": 6.0,
+        "p50": 8.0,
+        "p75": 11.0,
+        "p90": 14.0
+      },
+      "title_pattern_freq": {
+        "has_question": 0.16962025316455695,
+        "has_exclamation": 0.22025316455696203,
+        "has_digit": 0.49240506329113926,
+        "has_emoji": 0.22278481012658227,
+        "has_pipe_or_bracket": 0.11012658227848102,
+        "avg_allcaps_words": 0.8341772151898734
+      },
+      "publish_to_trend_hours": {
+        "p25": 27.712083333333332,
+        "p50": 86.99916666666667,
+        "p75": 174.12277777777777,
+        "p90": 339.03827777777843
+      },
+      "publish_hour_utc_distribution": {
+        "0": 8,
+        "1": 8,
+        "2": 12,
+        "3": 18,
+        "4": 21,
+        "5": 18,
+        "6": 17,
+        "7": 17,
+        "8": 25,
+        "9": 35,
+        "10": 17,
+        "11": 17,
+        "12": 34,
+        "13": 39,
+        "14": 42,
+        "15": 51,
+        "16": 52,
+        "17": 47,
+        "18": 117,
+        "19": 48,
+        "20": 41,
+        "21": 62,
+        "22": 22,
+        "23": 22
+      },
+      "top_tags": [
+        {
+          "tag": "tech",
+          "count": 58
+        },
+        {
+          "tag": "apple",
+          "count": 57
+        },
+        {
+          "tag": "samsung",
+          "count": 50
+        },
+        {
+          "tag": "galaxy s26 ultra",
+          "count": 41
+        },
+        {
+          "tag": "s26 ultra",
+          "count": 38
+        },
+        {
+          "tag": "galaxy s26",
+          "count": 38
+        },
+        {
+          "tag": "pc",
+          "count": 33
+        },
+        {
+          "tag": "s26",
+          "count": 32
+        },
+        {
+          "tag": "technology",
+          "count": 31
+        },
+        {
+          "tag": "galaxy",
+          "count": 29
+        },
+        {
+          "tag": "nvidia",
+          "count": 29
+        },
+        {
+          "tag": "iphone",
+          "count": 27
+        },
+        {
+          "tag": "ai",
+          "count": 24
+        },
+        {
+          "tag": "unboxing",
+          "count": 22
+        },
+        {
+          "tag": "samsung s26 ultra",
+          "count": 22
+        },
+        {
+          "tag": "review",
+          "count": 21
+        },
+        {
+          "tag": "samsung galaxy s26 ultra",
+          "count": 19
+        },
+        {
+          "tag": "gaming",
+          "count": 19
+        },
+        {
+          "tag": "amd",
+          "count": 19
+        },
+        {
+          "tag": "shorts",
+          "count": 18
+        },
+        {
+          "tag": "samsung s26",
+          "count": 18
+        },
+        {
+          "tag": "gadget",
+          "count": 16
+        },
+        {
+          "tag": "galaxy s26 plus",
+          "count": 16
+        },
+        {
+          "tag": "samsung galaxy s26",
+          "count": 16
+        },
+        {
+          "tag": "programming",
+          "count": 16
+        },
+        {
+          "tag": "hardware",
+          "count": 15
+        },
+        {
+          "tag": "mac mini",
+          "count": 15
+        },
+        {
+          "tag": "microsoft",
+          "count": 15
+        },
+        {
+          "tag": "science",
+          "count": 14
+        },
+        {
+          "tag": "gadgets",
+          "count": 13
+        },
+        {
+          "tag": "tutorial",
+          "count": 13
+        },
+        {
+          "tag": "galaxy s26+",
+          "count": 13
+        },
+        {
+          "tag": "linus",
+          "count": 13
+        },
+        {
+          "tag": "camera",
+          "count": 12
+        },
+        {
+          "tag": "mac",
+          "count": 12
+        },
+        {
+          "tag": "pc gaming",
+          "count": 12
+        },
+        {
+          "tag": "pc building",
+          "count": 11
+        },
+        {
+          "tag": "satisfying",
+          "count": 11
+        },
+        {
+          "tag": "design",
+          "count": 11
+        },
+        {
+          "tag": "ces",
+          "count": 11
+        },
+        {
+          "tag": "s26 ultra review",
+          "count": 11
+        },
+        {
+          "tag": "ltt",
+          "count": 11
+        },
+        {
+          "tag": "news",
+          "count": 11
+        },
+        {
+          "tag": "new",
+          "count": 11
+        },
+        {
+          "tag": "macbook",
+          "count": 11
+        },
+        {
+          "tag": "iphone 17e",
+          "count": 11
+        },
+        {
+          "tag": "apple event",
+          "count": 11
+        },
+        {
+          "tag": "developer",
+          "count": 11
+        },
+        {
+          "tag": "web development",
+          "count": 11
+        },
+        {
+          "tag": "pc tips",
+          "count": 10
+        }
+      ],
+      "top_title_tokens": [
+        {
+          "token": "s26",
+          "count": 137
+        },
+        {
+          "token": "samsung",
+          "count": 132
+        },
+        {
+          "token": "galaxy",
+          "count": 110
+        },
+        {
+          "token": "ultra",
+          "count": 87
+        },
+        {
+          "token": "apple",
+          "count": 45
+        },
+        {
+          "token": "2026",
+          "count": 44
+        },
+        {
+          "token": "iphone",
+          "count": 41
+        },
+        {
+          "token": "tech",
+          "count": 36
+        },
+        {
+          "token": "pro",
+          "count": 35
+        },
+        {
+          "token": "shorts",
+          "count": 27
+        },
+        {
+          "token": "unpacked",
+          "count": 23
+        },
+        {
+          "token": "nokia",
+          "count": 20
+        },
+        {
+          "token": "000",
+          "count": 20
+        },
+        {
+          "token": "screen",
+          "count": 19
+        },
+        {
+          "token": "secret",
+          "count": 18
+        },
+        {
+          "token": "battery",
+          "count": 18
+        },
+        {
+          "token": "donut",
+          "count": 17
+        },
+        {
+          "token": "solid",
+          "count": 17
+        },
+        {
+          "token": "state",
+          "count": 17
+        },
+        {
+          "token": "car",
+          "count": 16
+        },
+        {
+          "token": "one",
+          "count": 16
+        },
+        {
+          "token": "test",
+          "count": 15
+        },
+        {
+          "token": "nvidia",
+          "count": 15
+        },
+        {
+          "token": "later",
+          "count": 14
+        },
+        {
+          "token": "hands",
+          "count": 14
+        },
+        {
+          "token": "feature",
+          "count": 14
+        },
+        {
+          "token": "unboxing",
+          "count": 14
+        },
+        {
+          "token": "days",
+          "count": 13
+        },
+        {
+          "token": "real",
+          "count": 13
+        },
+        {
+          "token": "phone",
+          "count": 13
+        },
+        {
+          "token": "google",
+          "count": 13
+        },
+        {
+          "token": "button",
+          "count": 12
+        },
+        {
+          "token": "can",
+          "count": 12
+        },
+        {
+          "token": "best",
+          "count": 12
+        },
+        {
+          "token": "buy",
+          "count": 12
+        },
+        {
+          "token": "model",
+          "count": 12
+        },
+        {
+          "token": "gemini",
+          "count": 12
+        },
+        {
+          "token": "protection",
+          "count": 11
+        },
+        {
+          "token": "february",
+          "count": 11
+        },
+        {
+          "token": "keyboard",
+          "count": 11
+        },
+        {
+          "token": "display",
+          "count": 11
+        },
+        {
+          "token": "first",
+          "count": 11
+        },
+        {
+          "token": "finally",
+          "count": 11
+        },
+        {
+          "token": "made",
+          "count": 11
+        },
+        {
+          "token": "das",
+          "count": 11
+        },
+        {
+          "token": "ios",
+          "count": 11
+        },
+        {
+          "token": "replay",
+          "count": 10
+        },
+        {
+          "token": "para",
+          "count": 10
+        },
+        {
+          "token": "world",
+          "count": 10
+        },
+        {
+          "token": "here",
+          "count": 10
+        }
+      ],
+      "category_name": "Science & Technology"
+    }
+  }
+}

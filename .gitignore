@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Raw trending CSVs — large, not needed on the server since
+# backend/data/benchmarks.json is pre-built and committed.
+*_Trending.csv
+
+# Large data files (optional — remove if you want them tracked)
+# features.csv
+# video_rollup.csv

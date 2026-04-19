@@ -1,0 +1,56 @@
+{
+  "video_id": "mock_strong",
+  "url": "https://www.youtube.com/watch?v=mock_strong",
+  "metadata": {
+    "title": "Mortal Kombat II | Official Trailer 2 (2026)",
+    "channel_title": "Warner Bros. Pictures",
+    "publish_time": "2026-02-25T18:01:17+00:00",
+    "duration_seconds": 135,
+    "views": 3200000,
+    "likes": 95000,
+    "comments": 5800,
+    "thumbnail_url": "https://i.ytimg.com/vi/mock_strong/maxresdefault.jpg"
+  },
+  "category": {
+    "id": 24,
+    "name": "Entertainment"
+  },
+  "virality_score": 79.8,
+  "virality_label": "Likely",
+  "used_gemini": true,
+  "sub_scores": {
+    "title_quality": 78.0,
+    "tag_relevance": 78.8,
+    "engagement_health": 62.7,
+    "audience_traction": 94.5,
+    "timing": 72.7,
+    "description_quality": 87.0,
+    "hook_strength": 82.0,
+    "pacing": 75.0,
+    "content_quality": 88.0,
+    "retention_risk": 78.0,
+    "thumbnail_fit": 85.0,
+    "topic_fit": 90.0
+  },
+  "insights": [
+    "Title length 44 sits inside the trending sweet spot (39\u201376 chars).",
+    "Title includes a number \u2014 common in 37% of trending titles here.",
+    "Title uses | or brackets \u2014 common in 41% of trending titles here.",
+    "Title reuses trending vocabulary: 2026, trailer.",
+    "4 of your tags match the top trending tags for this category: 2026, film, movie, trailer.",
+    "Like rate 2.97% \u2014 category median 2.71%, p90 8.96%.",
+    "Comment rate 0.181% \u2014 category median 0.080%, p90 0.381%.",
+    "3,200,000 views \u2014 category median is 161,395, p90 2,057,837.",
+    "Published at 18:00 UTC \u2014 that hour produces 6.3% of trending uploads in this category (peak is 16:00 UTC at 8.6%).",
+    "Description length (206 chars) is in the productive band (150\u20131500).",
+    "2 hashtags \u2014 in the helpful range.",
+    "[Gemini \u00b7 hook_strength] Opens on a tight fight choreography shot with quick cuts.",
+    "[Gemini \u00b7 pacing] Trailer cuts accelerate through the middle third.",
+    "[Gemini \u00b7 content_quality] Blockbuster-grade VFX and sound design.",
+    "[Gemini \u00b7 retention_risk] Mid-trailer dialogue lull could drop casual viewers.",
+    "[Gemini \u00b7 thumbnail_fit] Thumbnail features the main antagonist, matches payoff.",
+    "[Gemini \u00b7 topic_fit] Gaming-adaptation trailers are a high-performing niche in 2026."
+  ],
+  "suggestions": [],
+  "category_resolved": "Entertainment"
+}

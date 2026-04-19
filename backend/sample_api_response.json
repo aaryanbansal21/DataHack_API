@@ -1,0 +1,267 @@
+{
+  "video_id": "STRONG1stID",
+  "url": "https://www.youtube.com/watch?v=STRONG1stID",
+  "metadata": {
+    "title": "Mortal Kombat II | Official Trailer 2 (2026)",
+    "channel_title": "Warner Bros. Pictures",
+    "channel_id": "UCjmJDM5pRKbUlVIzDYYWb6g",
+    "channel_follower_count": null,
+    "publish_time": "2026-02-25T18:01:17+00:00",
+    "duration_seconds": 135,
+    "views": 3200000,
+    "likes": 95000,
+    "comments": 5800,
+    "thumbnail_url": "https://i.ytimg.com/vi/mock_strong/maxresdefault.jpg",
+    "tags_count": 9
+  },
+  "category": {
+    "id": 24,
+    "name": "Entertainment"
+  },
+  "virality_score": 78.4,
+  "virality_label": "Likely",
+  "used_gemini": false,
+  "sub_scores": {
+    "title_quality": 78.0,
+    "tag_relevance": 78.8,
+    "engagement_health": 62.7,
+    "audience_traction": 94.5,
+    "timing": 72.7,
+    "description_quality": 87.0
+  },
+  "heuristic_breakdown": {
+    "title_quality": {
+      "score": 78.0,
+      "sub": {
+        "length": 95.9,
+        "patterns": 73.3,
+        "trending_token_overlap": 56
+      },
+      "evidence": [
+        "Title length 44 sits inside the trending sweet spot (39\u201376 chars).",
+        "Title includes a number \u2014 common in 37% of trending titles here.",
+        "Title uses | or brackets \u2014 common in 41% of trending titles here.",
+        "Title reuses trending vocabulary: 2026, trailer."
+      ]
+    },
+    "tag_relevance": {
+      "score": 78.8,
+      "sub": {
+        "count": 80,
+        "overlap": 78,
+        "num_tags": 9,
+        "num_overlap": 4
+      },
+      "evidence": [
+        "4 of your tags match the top trending tags for this category: 2026, film, movie, trailer."
+      ],
+      "missing_top_tags": [
+        "kinocheck",
+        "live",
+        "netflix",
+        "kpop",
+        "k-pop",
+        "german",
+        "cinema",
+        "deutsch",
+        "idol",
+        "2025"
+      ]
+    },
+    "engagement_health": {
+      "score": 62.7,
+      "sub": {
+        "like_rate_percentile": 53.0,
+        "comment_rate_percentile": 74.5,
+        "like_rate": 0.0296875,
+        "comment_rate": 0.0018125
+      },
+      "evidence": [
+        "Like rate 2.97% \u2014 category median 2.71%, p90 8.96%.",
+        "Comment rate 0.181% \u2014 category median 0.080%, p90 0.381%."
+      ]
+    },
+    "audience_traction": {
+      "score": 94.5,
+      "sub": {
+        "views_percentile": 94.5
+      },
+      "evidence": [
+        "3,200,000 views \u2014 category median is 161,395, p90 2,057,837."
+      ]
+    },
+    "timing": {
+      "score": 72.7,
+      "sub": {
+        "publish_hour_utc": 18,
+        "share_of_trending": 0.06265733301148316,
+        "peak_hour_utc": 16,
+        "peak_share": 0.0861753853581158
+      },
+      "evidence": [
+        "Published at 18:00 UTC \u2014 that hour produces 6.3% of trending uploads in this category (peak is 16:00 UTC at 8.6%)."
+      ]
+    },
+    "description_quality": {
+      "score": 87.0,
+      "sub": {
+        "length": 206,
+        "urls": 0,
+        "hashtags": 2
+      },
+      "evidence": [
+        "Description length (206 chars) is in the productive band (150\u20131500).",
+        "2 hashtags \u2014 in the helpful range."
+      ]
+    }
+  },
+  "gemini_analysis": null,
+  "insights": [
+    "Title length 44 sits inside the trending sweet spot (39\u201376 chars).",
+    "Title includes a number \u2014 common in 37% of trending titles here.",
+    "Title uses | or brackets \u2014 common in 41% of trending titles here.",
+    "Title reuses trending vocabulary: 2026, trailer.",
+    "4 of your tags match the top trending tags for this category: 2026, film, movie, trailer.",
+    "Like rate 2.97% \u2014 category median 2.71%, p90 8.96%.",
+    "Comment rate 0.181% \u2014 category median 0.080%, p90 0.381%.",
+    "3,200,000 views \u2014 category median is 161,395, p90 2,057,837.",
+    "Published at 18:00 UTC \u2014 that hour produces 6.3% of trending uploads in this category (peak is 16:00 UTC at 8.6%).",
+    "Description length (206 chars) is in the productive band (150\u20131500).",
+    "2 hashtags \u2014 in the helpful range."
+  ],
+  "suggestions": [],
+  "benchmark_snapshot": {
+    "video_count": 28999,
+    "views_p50": 161395.0,
+    "views_p90": 2057837.400000001,
+    "like_rate_p50": 0.02713707947056384,
+    "like_rate_p90": 0.0895985941264769,
+    "comment_rate_p50": 0.0008013051266249287,
+    "comment_rate_p90": 0.0038105225374207388,
+    "title_char_len_p50": 54.0,
+    "top_tags": [
+      {
+        "tag": "trailer",
+        "count": 2462
+      },
+      {
+        "tag": "movie",
+        "count": 2211
+      },
+      {
+        "tag": "kinocheck",
+        "count": 1851
+      },
+      {
+        "tag": "live",
+        "count": 1779
+      },
+      {
+        "tag": "netflix",
+        "count": 1734
+      },
+      {
+        "tag": "kpop",
+        "count": 1323
+      },
+      {
+        "tag": "film",
+        "count": 1182
+      },
+      {
+        "tag": "k-pop",
+        "count": 1092
+      },
+      {
+        "tag": "german",
+        "count": 1074
+      },
+      {
+        "tag": "cinema",
+        "count": 1052
+      },
+      {
+        "tag": "deutsch",
+        "count": 1025
+      },
+      {
+        "tag": "idol",
+        "count": 993
+      },
+      {
+        "tag": "2025",
+        "count": 982
+      },
+      {
+        "tag": "prime video",
+        "count": 972
+      },
+      {
+        "tag": "jovem nerd",
+        "count": 957
+      }
+    ],
+    "top_title_tokens": [
+      {
+        "token": "trailer",
+        "count": 3414
+      },
+      {
+        "token": "netflix",
+        "count": 2441
+      },
+      {
+        "token": "2026",
+        "count": 1639
+      },
+      {
+        "token": "enhypen",
+        "count": 1572
+      },
+      {
+        "token": "mubi",
+        "count": 1302
+      },
+      {
+        "token": "shorts",
+        "count": 1285
+      },
+      {
+        "token": "now",
+        "count": 1272
+      },
+      {
+        "token": "2025",
+        "count": 1268
+      },
+      {
+        "token": "season",
+        "count": 1117
+      },
+      {
+        "token": "theaters",
+        "count": 1112
+      },
+      {
+        "token": "only",
+        "count": 879
+      },
+      {
+        "token": "movie",
+        "count": 877
+      },
+      {
+        "token": "teaser",
+        "count": 868
+      },
+      {
+        "token": "german",
+        "count": 849
+      },
+      {
+        "token": "deutsch",
+        "count": 823
+      }
+    ]
+  }
+}
