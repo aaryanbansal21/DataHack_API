@@ -144,9 +144,11 @@ async def analyze(req: AnalyzeRequest) -> AnalyzeResponse:
 
     canonical_url = f"https://www.youtube.com/watch?v={vid}"
 
-    # 1) Metadata (yt-dlp) — blocking network call, run in thread so async loop stays free.
+    # 1) Metadata — blocking network call, run in thread so async loop stays free.
     try:
         metadata = await asyncio.to_thread(youtube.fetch_metadata, vid)
+    except youtube.VideoNotFoundError as e:
+        raise HTTPException(status_code=404, detail=str(e)) from e
     except youtube.MetadataError as e:
         raise HTTPException(status_code=502, detail=str(e)) from e
 

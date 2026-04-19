@@ -13,6 +13,9 @@ services:
     envVars:
       - key: GEMINI_API_KEY
         sync: false            # ← set this in the Render dashboard, never in the repo
+      - key: YOUTUBE_API_KEY
+        sync: false            # ← required on cloud hosts; yt-dlp is blocked by YouTube's
+                                #    bot detection from datacenter IPs.
       - key: GEMINI_MODEL
         value: gemini-2.5-flash
       - key: PYTHON_VERSION

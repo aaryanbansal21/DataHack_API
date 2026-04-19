@@ -145,12 +145,23 @@ def score_title(title: str, block: dict, tag_hits_hint: set[str] | None = None) 
     }
 
 
-def score_tags(tags: list[str], block: dict) -> dict:
+def score_tags(tags: list[str] | None, block: dict) -> dict:
     evidence: list[str] = []
-    tags_lc = {t.lower().strip() for t in (tags or []) if t and t.strip()}
     top_tags = [t["tag"] for t in block.get("top_tags", [])]
     top_set = set(top_tags)
 
+    # `tags is None` ⇢ the metadata backend couldn't tell us (YouTube Data API only returns
+    # tags to the channel owner). Treat as "unknown" and return a neutral score so we don't
+    # penalise every video fetched via the public API.
+    if tags is None:
+        evidence.append(
+            "Tag data isn't available via YouTube's public API for this video. "
+            "Skipping tag score; compare your tags against the top trending tags below."
+        )
+        return {"score": 60.0, "sub": {"count": None, "overlap": None, "unavailable": True},
+                "evidence": evidence, "missing_top_tags": top_tags[:10]}
+
+    tags_lc = {t.lower().strip() for t in tags if t and t.strip()}
     if not tags_lc:
         evidence.append("No tags set. Trending videos in this category average several tags.")
         return {"score": 25.0, "sub": {"count": 0, "overlap": 0}, "evidence": evidence,
@@ -314,9 +325,10 @@ def score_description(description: str, block: dict) -> dict:
 # --- Orchestration ----------------------------------------------------------
 
 def score_all(metadata: dict, block: dict) -> dict:
-    tag_hits = set(t.lower() for t in (metadata.get("tags") or []))
+    raw_tags = metadata.get("tags")  # list | None — preserve None to mean "unavailable"
+    tag_hits = set(t.lower() for t in (raw_tags or []))
     title = score_title(metadata.get("title", ""), block, tag_hits)
-    tags = score_tags(metadata.get("tags") or [], block)
+    tags = score_tags(raw_tags, block)
     engagement = score_engagement(int(metadata.get("views") or 0),
                                    metadata.get("likes"),
                                    metadata.get("comments"),
@@ -350,13 +362,26 @@ def build_suggestions(heuristic: dict, metadata: dict, block: dict) -> list[dict
             "examples": tokens_hint[:6],
         })
 
-    # Tag suggestions
+    # Tag suggestions — skip when tag data was unavailable (score would be the neutral 60).
     missing = heuristic["tag_relevance"].get("missing_top_tags", [])
-    if heuristic["tag_relevance"]["score"] < 70 and missing:
+    tag_unavailable = heuristic["tag_relevance"]["sub"].get("unavailable", False)
+    if not tag_unavailable and heuristic["tag_relevance"]["score"] < 70 and missing:
         suggestions.append({
             "area": "tags",
             "priority": "high",
             "suggestion": f"Add these trending tags that fit your video: {', '.join(missing[:6])}",
+            "examples": missing[:10],
+        })
+    elif tag_unavailable and missing:
+        # Still surface the reference tags, but as "consider adding" guidance rather than fix-this.
+        suggestions.append({
+            "area": "tags",
+            "priority": "low",
+            "suggestion": (
+                "YouTube hides your tags from the public API, so we can't audit them directly. "
+                f"For reference, the most common trending tags in this category are: "
+                f"{', '.join(missing[:6])}."
+            ),
             "examples": missing[:10],
         })
 
